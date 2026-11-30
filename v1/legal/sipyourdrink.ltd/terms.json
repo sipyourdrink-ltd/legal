@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "site": "sipyourdrink.ltd",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · sipyourdrink.ltd",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Plain-language terms for the sipyourdrink.ltd studio index, linked projects, and optional radio strip.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope and operator",
+          "paragraphs": [
+            "These Terms of Use cover the sipyourdrink.ltd website and its public discovery endpoints (including /llms.txt, /ai.txt, and /404).",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle). Because there is no corporate entity, these terms form an agreement directly between you and Alex Chernysh as an individual.",
+            "The projects and sites linked from this index — Bernstein (bernstein.run), regularcv (regularcv.com), Patefona (patefona.com), Andantino (getandantino.com), GlyphShift (glyphshift.app), and alexchernysh.com — publish their own site terms, privacy notices, and software or media licences. Source code published on GitHub (including open-source repositories such as Bernstein and regularcv under Apache-2.0, and the open-source RightLayout foundation under Apache-2.0 on which the proprietary GlyphShift macOS application is built) is governed by the licence file in each respective repository."
+          ]
+        },
+        {
+          "id": "permitted-use",
+          "heading": "2. What you can do",
+          "paragraphs": [
+            "You may read, link to, and quote reasonable excerpts from anything published on sipyourdrink.ltd, provided you cite the source with a link back. You may also play the optional inline Patefona radio strip in the footer for personal listening."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "3. What you cannot do",
+          "paragraphs": [
+            "To keep the studio index available and accurate for everyone, you agree not to:"
+          ],
+          "bullets": [
+            "Scrape or poll the site at a rate that degrades availability; sustained abusive traffic may be rate-limited or blocked by IP address.",
+            "Send malicious traffic, automated vulnerability scans, exploit payloads, or coordinated botnet requests; repeat abuse may be reported to the originating network provider.",
+            "Pass off the studio's copy, project names, visual marks, or custom Sisyphus-in-ouroboros 404 artwork as your own, or imply affiliation or endorsement where none exists."
+          ]
+        },
+        {
+          "id": "radio-strip",
+          "heading": "4. Optional Patefona radio strip",
+          "paragraphs": [
+            "The footer includes an optional inline audio strip for Patefona (patefona.com), a non-commercial cultural radio station also operated by Alex Chernysh. Audio is configured with preload=\"none\" and streams only when you press Play. Broadcasts feature public-domain and Creative Commons archival recordings alongside clearly disclosed AI-synthesised announcer voices/sound effects (ElevenLabs) and short tango station IDs (Suno); zero ElevenLabs Music tracks are aired. Full broadcast credits and public-space notes are published on patefona.com."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. No warranty and limitation of liability",
+          "paragraphs": [
+            "sipyourdrink.ltd is provided \"as is\" and \"as available\" without warranties of any kind, express or implied. Project summaries on this index are informational overviews; each project's own website and repository licence are the authoritative reference for functionality, availability, and licensing.",
+            "To the maximum extent permitted by applicable law, Alex Chernysh is not liable for indirect, incidental, consequential, or downstream losses (including lost time, data, or outlays) arising from reliance on this site. Nothing in these terms excludes or limits any statutory right or liability that cannot be waived under applicable law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision of these terms is held unenforceable, the remaining provisions continue in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Changes and contact",
+          "paragraphs": [
+            "When these terms change, the effective and last-updated dates at the top of this page move. Continued use of sipyourdrink.ltd after an update takes effect means you accept the updated terms.",
+            "Questions, copyright or takedown notices, and abuse reports: hey@sipyourdrink.ltd."
+          ]
+        }
+      ]
+    }
+  }
+}

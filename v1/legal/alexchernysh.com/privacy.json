@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "site": "alexchernysh.com",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "alex@alexchernysh.com",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "ru",
+    "he"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Privacy · Alex Chernysh",
+      "title": "Privacy",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "What alexchernysh.com collects: self-hosted Umami custom events, complete historical chat-assistant retention disclosures, browser storage, /mcp & /radio, and GDPR / Israeli PPL rights.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Who runs this site and voluntary provision",
+          "paragraphs": [
+            "alexchernysh.com is a personal portfolio, technical blog, and CV site operated by Alex Chernysh, an individual software developer in Haifa, Israel (data controller). Privacy contact: alex@alexchernysh.com.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): you have no statutory obligation to provide personal data when visiting alexchernysh.com. Writing an email to alex@alexchernysh.com, entering a password on a restricted note page, or pressing Play on /radio is completely voluntary; without doing so, all public portfolio pages, blog posts, and CVs remain open to you."
+          ]
+        },
+        {
+          "id": "analytics-and-contact",
+          "heading": "2. Analytics events and contact email",
+          "paragraphs": [
+            "We process minimal technical data under GDPR Article 6(1)(f) (legitimate interest in aggregate traffic measurement) and Article 6(1)(b)/(f) (answering messages you send):"
+          ],
+          "bullets": [
+            "Pageview and interaction events (self-hosted EU Umami): A self-hosted Umami at analytics.alexchernysh.com (hosted on Netcup GmbH in the EU) counts page visits and outbound link clicks. Cookieless: no stored IP addresses (used only at the moment of the visit to look up country and city), no device fingerprints, no personal identifiers. A visit record holds the page, time, referring site, browser, operating system, device type, language, country and city. Besides page views and outbound link clicks, the site sends custom analytics events for portfolio, blog, and CV interactions. These events carry numbers, yes/no values and short labels. Some also carry the path of the page you were on, the address of a source you clicked, or the title of a related post you clicked. They never carry text you type. Records older than 24 months are deleted. Note: the script tag does not set data-do-not-track, but you can turn browser analytics off on your device at any time (GDPR Art. 21) by setting localStorage.setItem('umami:disabled', 'true') in your browser console or blocking analytics.alexchernysh.com.",
+            "Contact email, if you send one: We keep your email so we can reply. We do not add you to any mailing list without your asking."
+          ]
+        },
+        {
+          "id": "historical-chat-assistant",
+          "heading": "3. Historical chat assistant records (switched off 20 November 2026)",
+          "paragraphs": [
+            "The chat assistant was switched off on 20 November 2026. The site no longer offers it, and the address it used no longer answers questions.",
+            "While it ran, the service that answered kept, for each question, the first 200 characters of the question, a numerical representation of it used for search, a hash of the question, a hash of your IP address made with a salt that changes daily, your locale, the model, timing, whether the question was declined, and the time. These records are deleted after 90 days; the last of them will be deleted by 18 February 2027.",
+            "A separate table, written on 5 September 2026, also holds the full text of questions sent to the assistant, each with a numerical representation used for search. It was read on 29 November 2026 to analyse, in aggregate, what visitors asked about. It is not used for anything else. No deletion date is set for it yet.",
+            "A separate integrity log keeps, for each answer, a hash of the question and of the session, the model, the cost, your locale, the passages cited and their addresses on this site, a search score, timing, and whether and why the question was declined. It holds no question or answer text. Entries older than 24 months are deleted.",
+            "Until 19 September 2026 the chat assistant also wrote the full text of questions and answers to a log on the server, together with a session identifier, the country, a shortened browser name and a daily-salted hash of the IP address. That logging is switched off. The file from that period still exists. It was read on 29 November 2026 for the same analysis. It is not used for anything else. No deletion date is set for it yet.",
+            "Until 20 November 2026 the site also sent one event to the analytics server for each answer: the model, timing, the lengths of the question and the answer, token counts, your locale, the position of the message in the conversation, a similarity score, and whether the answer came from a cache or was declined. The browser also recorded that a question was sent from the chat. None of these events carries question or answer text. Your IP address and browser details were sent with them and used as for a page view. The events are kept and deleted like the other analytics records."
+          ]
+        },
+        {
+          "id": "server-logs-mcp-and-radio",
+          "heading": "4. Server logs, /mcp endpoint, and /radio player",
+          "paragraphs": [
+            "Reverse-proxy logs (GDPR Art. 6(1)(f) outage and abuse debugging): A log file on our Netcup (EU) server is deleted 14 days after it is rotated, so an entry is kept for up to about three weeks. An entry holds the URL, status, response size, user agent, and the IP address shortened to its network (the last 8 bits of an IPv4 address and the last 80 bits of an IPv6 address are removed). The referring page is not logged, and entries are never joined to any other identifier.",
+            "Public /mcp endpoint: Stateless JSON-RPC requests to /mcp (get_profile, list_projects, get_cv) set no cookies, apply per-IP rate limits in memory, and log protocol initialization metadata (mcp.initialize client_name and client_version) in application logs.",
+            "/radio page (AsciiRadioPlayer): Renders an optional player (<audio preload=\"none\">). Pressing Play connects your browser to https://patefona.com/radio.mp3 (operated by Alex Chernysh on Netcup EU) or fetches HLS audio segments via same-origin /api/patefona/tv/*, while reading live track titles through same-origin /api/patefona/status."
+          ]
+        },
+        {
+          "id": "cookies-and-browser-storage",
+          "heading": "5. Cookies, trackers we do not run, and browser storage",
+          "paragraphs": [
+            "No advertising trackers, no Google Analytics, no Facebook pixel, no session replay, and no device fingerprinting. Fonts are self-hosted, and although static.cloudflareinsights.com may appear in legacy CSP headers until cleaned up, the site loads no Cloudflare Browser Insights script.",
+            "Cookies are never used for tracking. The only cookies the site sets are strictly necessary HttpOnly sign-in cookies on password-protected routes after you enter a valid password: hireex_private_sales (30-day expiry) and hireex_legal_challenge_notes (14-day expiry).",
+            "The site's own code keeps a few preference flags in your browser's storage that stay on your device and are never sent anywhere: theme (localStorage, light/dark theme via next-themes), portfolio:locale-hint-dismissed (localStorage, set when you dismiss or follow the language suggestion), cv-sound-enabled and v3sound (localStorage, your sound setting on interactive CV pages), and hireex:locale-switch-state (sessionStorage, page and scroll position kept across a language switch until the tab closes). The analytics script only reads umami:disabled, which only you can set."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "6. Third parties and international transfers",
+          "paragraphs": [
+            "External services receive only the request they directly need to serve, never our analytics events: Cloudflare, Inc. (EU/US CDN and reverse proxy in front of every request — safeguarded under the EU-US Data Privacy Framework and Standard Contractual Clauses), Netcup GmbH (EU data centre hosting our origin servers, analytics.alexchernysh.com, and patefona.com — EU adequacy), and GitHub, Inc. (when you click an outbound GitHub link). Until 20 November 2026, providers of language models and document search received questions sent to the retired chat assistant, earlier conversation messages, and cited passages; which providers did this changed over time."
+          ]
+        },
+        {
+          "id": "your-rights-and-changes",
+          "heading": "7. Your rights and policy changes",
+          "paragraphs": [
+            "Under the GDPR (Articles 15–22 and Article 21) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you can request access to, correction of, deletion of, restriction of, or a copy of any data we hold on you, or object to processing. Email alex@alexchernysh.com with your request and we will answer within 30 days. Because most records carry no name or email address, tell us the approximate date and what you asked or which page you opened so we can look for them. You also have the right to complain to your local EU/EEA or UK data-protection supervisory authority, or in Israel to the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il).",
+            "If this policy changes, the \"Last updated\" and effective dates at the top move and the change is mentioned in the next blog post."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": "ltr",
+      "eyebrow": "Приватность · Alex Chernysh",
+      "title": "Политика конфиденциальности",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
+      "summary": "Что обрабатывает alexchernysh.com: события собственного Umami, полное раскрытие архивных записей чат-ассистента, ключи браузера, /mcp и /radio, права по GDPR и закону Израиля.",
+      "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Кто отвечает за сайт и добровольность",
+          "paragraphs": [
+            "alexchernysh.com — личный сайт-портфолио, технический блог и раздел резюме, который ведёт Алекс Черныш (Alex Chernysh), разработчик ПО, частное лицо в Хайфе (Израиль) — контролёр персональных данных. Контакт по вопросам приватности: alex@alexchernysh.com.",
+            "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+            "Уведомление по ст. 11 Закона Израиля о защите приватности 5741-1981 (Поправка 13): при просмотре alexchernysh.com вы не обязаны по закону сообщать какие-либо персональные данные. Отправка письма на alex@alexchernysh.com, ввод пароля на закрытой странице заметок или запуск эфира на /radio полностью добровольны; без этого все открытые страницы портфолио, статьи и резюме остаются полностью доступными."
+          ]
+        },
+        {
+          "id": "analytics-and-contact",
+          "heading": "2. События аналитики и электронная почта",
+          "paragraphs": [
+            "Мы обрабатываем минимальные технические данные на основании ст. 6(1)(f) GDPR (законный интерес в обезличенной статистике посещаемости) и ст. 6(1)(b)/(f) GDPR (ответы на ваши письма):"
+          ],
+          "bullets": [
+            "Просмотры и события взаимодействия (собственный Umami в ЕС): сервер Umami на analytics.alexchernysh.com (хостинг Netcup GmbH в ЕС) считает посещения страниц и клики по внешним ссылкам без cookie, без сохранения IP-адресов (IP используется только в момент запроса для определения страны и города), без цифровых отпечатков устройства и личных идентификаторов. Запись о визите содержит страницу, время, реферер, браузер, ОС, тип устройства, язык, страну и город. Помимо просмотров и внешних кликов сайт отправляет пользовательские события взаимодействия с портфолио, блогом и страницами резюме: эти события передают числа, флаги да/нет и короткие метки, а в отдельных случаях — путь открытой страницы, адрес кликнутого источника или заголовок кликнутой похожей статьи; они никогда не содержат текст, который вы печатаете. Записи старше 24 месяцев удаляются. Атрибут data-do-not-track в теге скрипта не включён, но вы можете отключить аналитику в браузере в любой момент (ст. 21 GDPR), выполнив localStorage.setItem('umami:disabled', 'true') в консоли или заблокировав analytics.alexchernysh.com.",
+            "Контактный email, если вы написали сами: мы храним ваше письмо только для ответа и никогда не добавляем адрес в рассылки без вашей просьбы."
+          ]
+        },
+        {
+          "id": "historical-chat-assistant",
+          "heading": "3. Архивные записи прежнего чат-ассистента (отключён 20 ноября 2026 года)",
+          "paragraphs": [
+            "Чат-ассистент на сайте был отключён 20 ноября 2026 года: сайт больше его не предлагает, а прежний эндпоинт больше не отвечает на вопросы.",
+            "Пока ассистент работал, сервис ответов сохранял по каждому вопросу первые 200 символов вопроса, числовой вектор для поиска, хеш вопроса, хеш вашего IP-адреса с ежедневно меняющейся солью, локаль, модель, тайминги, отметку об отказе в ответе и время запроса. Эти записи удаляются через 90 дней — последние из них будут удалены не позднее 18 февраля 2027 года.",
+            "Отдельная таблица, записанная 5 сентября 2026 года, содержит полный текст вопросов, отправленных ассистенту, вместе с числовым поисковым вектором. Она была прочитана 29 ноября 2026 года для сводного анализа тем вопросов посетителей и более ни для чего не используется; дата её удаления пока не назначена.",
+            "Отдельный журнал целостности хранит по каждому ответу хеш вопроса и сессии, модель, стоимость вызова, локаль, процитированные фрагменты и их адреса на сайте, поисковый балл, тайминги, а также факт и причину отказа. Текстов вопросов и ответов в нём нет; записи старше 24 месяцев удаляются.",
+            "До 19 сентября 2026 года чат-ассистент также записывал полный текст вопросов и ответов в серверный лог-файл вместе с идентификатором сессии, страной, сокращённым именем браузера и хешем IP с суточной солью. Это логирование выключено. Файл того периода сохранён, был прочитан 29 ноября 2026 года для того же сводного анализа и ни для чего иного не используется; дата его удаления пока не назначена.",
+            "До 20 ноября 2026 года при каждом ответе сервер также отправлял одно событие в аналитику: модель, тайминги, длину вопроса и ответа, число токенов, локаль, номер реплики в диалоге, оценку сходства и флаг кэша/отказа; браузер отдельно отмечал факт отправки вопроса. Текстов вопросов и ответов эти события не содержат, а хранятся и удаляются они по общему 24-месячному графику аналитики."
+          ]
+        },
+        {
+          "id": "server-logs-mcp-and-radio",
+          "heading": "4. Серверные логи, эндпоинт /mcp и радиоплеер /radio",
+          "paragraphs": [
+            "Логи обратного прокси (ст. 6(1)(f) GDPR — диагностика сбоев и защита от атак): ротированный файл логов на сервере Netcup (ЕС) удаляется через 14 дней после ротации (общий срок хранения — до трёх недель). Запись содержит URL, код ответа, размер, user agent и усечённый до подсети IP-адрес (последние 8 бит IPv4 и последние 80 бит IPv6 обнуляются). Реферер не логируется, записи ни с чем не объединяются.",
+            "Публичный эндпоинт /mcp: безсессионные JSON-RPC запросы (get_profile, list_projects, get_cv) не ставят cookie, ограничиваются по частоте на IP в памяти и фиксируют метаданные инициализации клиента (mcp.initialize: client_name и client_version) в журнале приложения.",
+            "Страница /radio (AsciiRadioPlayer): рендерит опциональный плеер (<audio preload=\"none\">). При нажатии Play браузер воспроизводит поток https://patefona.com/radio.mp3 (оператор — Алекс Черныш, серверы Netcup в ЕС) или HLS-сегменты через /api/patefona/tv/*, получая название текущего трека через /api/patefona/status."
+          ]
+        },
+        {
+          "id": "cookies-and-browser-storage",
+          "heading": "5. Файлы cookie, отсутствие рекламных трекеров и хранилище браузера",
+          "paragraphs": [
+            "На сайте нет рекламных сетей, Google Analytics, пикселя Facebook, записи сессий и цифрового фингерпринтинга. Шрифты раздаются с нашего домена, а скрипт Cloudflare Browser Insights не подключается (даже если домен static.cloudflareinsights.com временно присутствует в заголовке CSP).",
+            "Cookie никогда не используются для отслеживания. Единственные cookie на сайте — строго необходимые HttpOnly cookie авторизации на закрытых паролем страницах после ввода верного пароля: hireex_private_sales (срок 30 дней) и hireex_legal_challenge_notes (срок 14 дней).",
+            "Код сайта хранит несколько локальных флагов в вашем браузере, которые не покидают ваше устройство: theme (localStorage — светлая/тёмная тема next-themes), portfolio:locale-hint-dismissed (localStorage — закрытие подсказки языка), cv-sound-enabled и v3sound (localStorage — настройка звука на интерактивных страницах резюме) и hireex:locale-switch-state (sessionStorage — страница и позиция прокрутки при смене языка до закрытия вкладки). Скрипт аналитики только читает ключ umami:disabled, который можете установить только вы."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "6. Сторонние сервисы и трансграничная передача",
+          "paragraphs": [
+            "Внешние сервисы получают только те запросы, которые непосредственно обслуживают, и никогда не получают события нашей аналитики: Cloudflare, Inc. (ЕС/США — CDN и прокси перед сайтом; защита по EU-US Data Privacy Framework и Стандартным договорным оговоркам ЕС — SCCs), Netcup GmbH (ЕС — дата-центр наших серверов, analytics.alexchernysh.com и patefona.com; адекватный уровень защиты ЕЭЗ) и GitHub, Inc. (при переходе по ссылкам на GitHub). До 20 ноября 2026 года провайдеры языковых моделей и векторного поиска получали вопросы, отправленные отключённому чат-ассистенту, предыдущие сообщения диалога и цитируемые фрагменты."
+          ]
+        },
+        {
+          "id": "your-rights-and-changes",
+          "heading": "7. Ваши права и изменения политики",
+          "paragraphs": [
+            "По GDPR (ст. 15–22 и 21) и Закону Израиля о защите приватности 5741-1981 (ст. 13–14 — זכות עיון, תיקון ומחיקה) вы можете запросить доступ к своим данным, их исправление, удаление, ограничение обработки или копию, а также заявить возражение. Напишите на alex@alexchernysh.com — мы ответим в течение 30 дней. Поскольку большинство записей не содержит имени или почты, укажите примерную дату и открытую страницу или заданный вопрос. Вы также вправе подать жалобу в надзорный орган по защите данных в ЕС/ЕЭЗ или Великобритании либо в Управление по защите приватности Израиля (הרשות להגנת הפרטיות, gov.il).",
+            "При изменении политики дата обновления вверху страницы меняется, а само изменение упоминается в следующем посте блога."
+          ]
+        }
+      ]
+    },
+    "he": {
+      "lang": "he",
+      "dir": "rtl",
+      "eyebrow": "פרטיות · Alex Chernysh",
+      "title": "מדיניות פרטיות",
+      "updatedLabel": "תאריך תחילה: 2026-12-02 · עודכן לאחרונה: 2026-11-30",
+      "summary": "מה נאסף באתר alexchernysh.com: אירועי Umami בשרת עצמי, גילוי מלא של רשומות עוזר הצ'אט ההיסטורי, אחסון בדפדפן, /mcp ו-/radio, וזכויותיכם לפי ה-GDPR וחוק הגנת הפרטיות.",
+      "operatorDisclosure": "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. מי מפעיל את האתר ומסירת מידע מרצון",
+          "paragraphs": [
+            "האתר alexchernysh.com הוא אתר פורטפוליו אישי, בלוג טכני וקורות חיים המופעל על ידי אלכס צ'רניש (Alex Chernysh), מפתח תוכנה ואדם פרטי בחיפה, ישראל (בעל השליטה במאגר המידע). ליצירת קשר בנושא פרטיות: alex@alexchernysh.com.",
+            "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+            "הודעה לפי סעיף 11 לחוק הגנת הפרטיות, התשמ\"א-1981 (כולל תיקון 13): אין עליכם חובה חוקית למסור מידע אישי בעת גלישה באתר. שליחת אימייל ל-alex@alexchernysh.com, הזנת סיסמה בעמוד מוגן או לחיצה על Play בעמוד /radio נעשות מרצונכם החופשי בלבד; גם בלעדיהן כל דפי הפורטפוליו, הבלוג וקורות החיים הציבוריים פתוחים בפניכם."
+          ]
+        },
+        {
+          "id": "analytics-and-contact",
+          "heading": "2. אירועי אנליטיקה ופניות באימייל",
+          "paragraphs": [
+            "אנו מעבדים נתונים טכניים מזעריים על בסיס סעיף 6(1)(f) ל-GDPR (אינטרס לגיטימי במדידה מצרפית של תנועה באתר) וסעיף 6(1)(b)/(f) (מענה לפניות שאתם שולחים):"
+          ],
+          "bullets": [
+            "צפיות בדפים ואירועי אינטראקציה (Umami בשרת עצמי באיחוד האירופי): מערכת Umami בכתובת analytics.alexchernysh.com (באירוח Netcup GmbH באיחוד האירופי) סופרת ביקורים בדפים ולחיצות על קישורים יוצאים ללא עוגיות (cookieless), ללא שמירת כתובות IP (המשמשות רגעית בלבד לזיהוי מדינה ועיר), ללא טביעת אצבע של המכשיר וללא מזהים אישיים. רשומת ביקור כוללת עמוד, זמן, אתר מפנה, דפדפן, מערכת הפעלה, סוג מכשיר, שפה, מדינה ועיר. נוסף על צפיות בדפים וקישורים יוצאים, האתר שולח אירועי אנליטיקה מותאמים לפעולות בפורטפוליו, בבלוג ובדפי קורות החיים: אירועים אלה נושאים מספרים, ערכי כן/לא ותוויות קצרות, ובחלקם גם את נתיב הדף שבו הייתם, כתובת של מקור שעליו לחצתם או כותרת של פוסט קשור שעליו לחצתם — והם לעולם אינם כוללים טקסט שאתם מקלידים. רשומות בנות יותר מ-24 חודשים נמחקות. תג הסקריפט אינו מפעיל data-do-not-track, אך תוכלו לכבות אנליטיקה בדפדפן בכל עת (סעיף 21 ל-GDPR) באמצעות הרצת localStorage.setItem('umami:disabled', 'true') במסוף הדפדפן או חסימת analytics.alexchernysh.com.",
+            "כתובת אימייל, אם פניתם אלינו: אנו שומרים את הודעתכם כדי להשיב לכם בלבד, ואיננו מוסיפים אתכם לשום רשימת תפוצה ללא בקשתכם."
+          ]
+        },
+        {
+          "id": "historical-chat-assistant",
+          "heading": "3. רשומות היסטוריות של עוזר הצ'אט (כובה ב-20 בנובמבר 2026)",
+          "paragraphs": [
+            "עוזר הצ'אט באתר כובה ב-20 בנובמבר 2026. האתר אינו מציע אותו עוד, והכתובת ששימשה אותו אינה משיבה עוד לשאלות.",
+            "במהלך פעילותו שמר שירות המענה עבור כל שאלה את 200 התווים הראשונים של השאלה, ייצוג מספרי שלה לצורכי חיפוש, גיבוב (hash) של השאלה, גיבוב של כתובת ה-IP שלכם עם מלח (salt) המשתנה מדי יום, השפה, המודל, זמני התגובה, האם השאלה נדחתה ומועד הפנייה. רשומות אלה נמחקות לאחר 90 יום — האחרונה שבהן תימחק עד 18 בפברואר 2027.",
+            "טבלה נפרדת שנכתבה ב-5 בספטמבר 2026 מחזיקה את הטקסט המלא של שאלות שנשלחו לעוזר לצד ייצוג מספרי לחיפוש. היא נקראה ב-29 בנובמבר 2026 כדי לנתח באופן מצרפי על אילו נושאים שאלו מבקרים, ואינה משמשת לשום מטרה אחרת; טרם נקבע לה מועד מחיקה.",
+            "יומן שלמות (integrity log) נפרד שומר לכל תשובה גיבוב של השאלה ושל השיחה, המודל, העלות, השפה, הקטעים שצוטטו וכתובותיהם באתר, ציון חיפוש, זמנים והאם ומדוע השאלה נדחתה. אין בו טקסט של שאלות או תשובות, ורשומות בנות יותר מ-24 חודשים נמחקות.",
+            "עד 19 בספטמבר 2026 כתב עוזר הצ'אט גם את הטקסט המלא של שאלות ותשובות לקובץ יומן בשרת יחד עם מזהה שיחה, מדינה, שם דפדפן מקוצר וגיבוב יומי של כתובת ה-IP. רישום זה כבוי. הקובץ מאותה תקופה עדיין קיים, נקרא ב-29 בנובמבר 2026 לאותו ניתוח מצרפי ואינו משמש לשום דבר אחר; טרם נקבע לו מועד מחיקה.",
+            "עד 20 בנובמבר 2026 שלח האתר גם אירוע אחד לשרת האנליטיקה עבור כל תשובה: המודל, זמנים, אורכי השאלה והתשובה, ספירת טוקנים, שפה, מיקום ההודעה בשיחה, ציון דמיון והאם התשובה הגיעה ממטמון או נדחתה, והדפדפן תיעד שנשלחה שאלה מהצ'אט. אירועים אלה אינם כוללים טקסט של שאלה או תשובה, והם נשמרים ונמחקים לפי לוח הזמנים הרגיל של רשומות האנליטיקה (24 חודשים)."
+          ]
+        },
+        {
+          "id": "server-logs-mcp-and-radio",
+          "heading": "4. יומני שרת, נקודת הקצה /mcp ונגן /radio",
+          "paragraphs": [
+            "יומני שרת פרוקסי (סעיף 6(1)(f) ל-GDPR — אבחון תקלות ומניעת שימוש לרעה): קובץ יומן בשרת Netcup (באיחוד האירופי) נמחק 14 יום לאחר סבב הרוטציה שלו (כך שרשומה נשמרת עד כשלושה שבועות). כל רשומה כוללת כתובת URL, קוד מצב, גודל תגובה, user agent וכתובת IP מקוצרת לרמת הרשת (8 הסיביות האחרונות ב-IPv4 ו-80 הסיביות האחרונות ב-IPv6 מוסרות). הדף המפנה אינו נרשם והרשומות אינן מוצלבות עם שום מזהה אחר.",
+            "נקודת הקצה הציבורית /mcp: בקשות JSON-RPC חסרות מצב (get_profile, list_projects, get_cv) אינן מציבות עוגיות, כפופות להגבלת קצב לפי IP בזיכרון ומתעדות מטא-דאטה של אתחול הפרוטוקול (mcp.initialize: client_name ו-client_version) ביומן היישום.",
+            "עמוד /radio (AsciiRadioPlayer): מציג נגן אופציונלי (<audio preload=\"none\">). לחיצה על Play מחברת את הדפדפן אל https://patefona.com/radio.mp3 (בהפעלת אלכס צ'רניש על שרתי Netcup באיחוד האירופי) או מושכת מקטעי שמע דרך /api/patefona/tv/* וקוראת את שם הרצועה הנוכחית דרך /api/patefona/status."
+          ]
+        },
+        {
+          "id": "cookies-and-browser-storage",
+          "heading": "5. עוגיות, מעקבים שאיננו מפעילים ואחסון בדפדפן",
+          "paragraphs": [
+            "אין באתר מעקבי פרסום, אין Google Analytics, אין פיקסל של Facebook, אין הקלטת סשנים ואין טביעת אצבע דיגיטלית. הגופנים מוגשים מהדומיין שלנו, וסקריפט Cloudflare Browser Insights אינו נטען (גם אם static.cloudflareinsights.com מופיע זמנית בכותרות CSP ישנות).",
+            "עוגיות אינן משמשות למעקב לעולם. העוגיות היחידות שהאתר מציב הן עוגיות התחברות הכרחיות מסוג HttpOnly בעמודים מוגני-סיסמה בלבד לאחר הזנת סיסמה נכונה: hireex_private_sales (תוקף 30 יום) ו-hireex_legal_challenge_notes (תוקף 14 יום).",
+            "קוד האתר שומר בדפדפן שלכם מספר דגלי העדפה שנשארים במכשירכם ואינם נשלחים לשום מקום: theme (ב-localStorage — ערכת נושא בהירה/כהה של next-themes), portfolio:locale-hint-dismissed (ב-localStorage — סגירת הצעת השפה), cv-sound-enabled ו-v3sound (ב-localStorage — הגדרת צליל בדפי קורות החיים האינטראקטיביים), ו-hireex:locale-switch-state (ב-sessionStorage — שמירת העמוד ומיקום הגלילה בעת החלפת שפה עד לסגירת הלשונית). סקריפט האנליטיקה קורא בלבד את המפתח umami:disabled, שאותו רק אתם יכולים להגדיר."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "6. צדדים שלישיים והעברות מידע בינלאומיות",
+          "paragraphs": [
+            "ספקים חיצוניים מקבלים אך ורק את הבקשה הישירה שעליהם לשרת, ולעולם אינם מקבלים את אירועי האנליטיקה שלנו: Cloudflare, Inc. (האיחוד האירופי / ארה\"ב — CDN ופרוקסי בחזית האתר, בכפוף למסגרת ה-EU-US Data Privacy Framework ולסעיפים החוזיים הסטנדרטיים — SCCs), Netcup GmbH (האיחוד האירופי — מרכז הנתונים המארח את השרתים שלנו, את analytics.alexchernysh.com ואת patefona.com, תחת הכרת תאימות אירופית), ו-GitHub, Inc. (בעת לחיצה על קישור ל-GitHub). עד 20 בנובמבר 2026 קיבלו ספקי מודלי שפה וחיפוש מסמכים את השאלות שנשלחו לעוזר הצ'אט שהושבת, הודעות קודמות באותה שיחה וקטעים שצוטטו."
+          ]
+        },
+        {
+          "id": "your-rights-and-changes",
+          "heading": "7. הזכויות שלכם ושינויים במדיניות",
+          "paragraphs": [
+            "לפי ה-GDPR (סעיפים 15–22 ו-21) וחוק הגנת הפרטיות, התשמ\"א-1981 (סעיפים 13–14 — זכות עיון, תיקון ומחיקה), באפשרותכם לבקש עיון במידע שאנו מחזיקים עליכם, תיקונו, מחיקתו, הגבלת עיבודו או קבלת עותק ממנו, וכן להתנגד לעיבוד. שלחו בקשה אל alex@alexchernysh.com ונשיב בתוך 30 יום. מאחר שמרבית הרשומות אינן כוללות שם או כתובת אימייל, ציינו את התאריך המשוער ומה שאלתם או איזה עמוד פתחתם כדי שנוכל לאתרן. כמו כן עומדת לכם הזכות להגיש תלונה לרשות הפיקוח במדינתכם באיחוד האירופי/בריטניה, ובישראל — לרשות להגנת הפרטיות (gov.il).",
+            "אם מדיניות זו תשתנה, תאריך העדכון בראש הדף יתעדכן והשינוי יצוין בפוסט הבא בבלוג."
+          ]
+        }
+      ]
+    }
+  }
+}

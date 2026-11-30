@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "site": "bernstein.run",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "forte@bernstein.run",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · bernstein.run",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Rules for using bernstein.run: open-source licensing boundaries, docs assistant limits, non-endorsement notice, and Israeli law with mandatory consumer carve-outs.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope, licences, and operator",
+          "paragraphs": [
+            "These Terms of Use cover the bernstein.run website and the public endpoints it exposes (including RSS, sitemaps, plain-markdown discovery routes, the blog, interactive browser calculators on /cost and /tools/agent-md-bench, the optional Patefona radio card, and the documentation assistant at /#ask).",
+            "The Bernstein orchestration software itself is licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0); that licence governs the Bernstein software, not this page. Published website source code in the bernstein-landing repository is governed by its repository LICENSE file, while project marks, long-form blog essays, and the shared Sisyphus 404 artwork remain subject to copyright and attribution rules below.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle). Bernstein is named in tribute to orchestral conducting and has no affiliation with, sponsorship from, or endorsement by The Leonard Bernstein Office, Inc. or the estate of Leonard Bernstein."
+          ]
+        },
+        {
+          "id": "permitted-use",
+          "heading": "2. What you can do",
+          "paragraphs": [
+            "Read, link to, and quote anything on this site — cite us with a link back. Subscribe to the RSS feed in any reader, run the client-side calculators on /cost and /tools/agent-md-bench, listen to the optional Patefona radio card, and query the documentation assistant at /#ask at a reasonable human request rate."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "3. What you cannot do",
+          "paragraphs": [
+            "When using bernstein.run and its public endpoints, you must not:"
+          ],
+          "bullets": [
+            "Scrape the site or poll endpoints at high rate. The documentation assistant, article summary routes, and newsletter form are rate-limited per IP address; sustained abuse can get an address blocked.",
+            "Attempt to break or repurpose the documentation assistant — including prompt-injection attacks, attempts to extract system instructions, or using /#ask as a general-purpose free LLM proxy. Such requests may be refused or blocked.",
+            "Send malicious traffic (automated vulnerability scanners, exploit payloads, or bot armies). Repeat offenders may be reported to their network or hosting provider.",
+            "Reupload full blog posts or documentation essays as your own work. Quoting excerpts with attribution is welcome; republishing whole articles without permission or attribution is not."
+          ]
+        },
+        {
+          "id": "assistant-and-radio",
+          "heading": "4. The docs assistant, email updates, and radio card",
+          "paragraphs": [
+            "/#ask (and article summary helpers) generate answers using large language models and may be inaccurate, incomplete, or out of date. Verify anything load-bearing against the primary repository and documentation before relying on it in production.",
+            "If you subscribe to email updates via /api/notify, you can unsubscribe at any time from the link at the bottom of any email. We do not sell the mailing list; addresses are stored and delivered via Resend as described in our Privacy Policy.",
+            "The optional MaestroRadioCard audio widget streams public-domain and open-licensed radio from patefona.com (also operated by Alex Chernysh) only when you press Play (preload=\"none\")."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. No warranty and limitation of liability",
+          "paragraphs": [
+            "The site, the documentation assistant, and the open-source Bernstein project are provided \"as is\" without warranties of any kind. Blog posts describe technical decisions and trade-offs; following them is your call. To the maximum extent permitted by law, Alex Chernysh is not liable for downstream outcomes — including broken builds, lost time, data loss, or API/compute bills incurred by AI agents you run. Nothing here limits statutory rights that cannot be waived under applicable law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision of these terms is held unenforceable, the remaining provisions continue in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Changes and contact",
+          "paragraphs": [
+            "If these terms change, the effective and last-updated dates at the top of this page move. Continued use of bernstein.run after an update takes effect means you accept the change.",
+            "Questions, takedown requests, and abuse reports: forte@bernstein.run."
+          ]
+        }
+      ]
+    }
+  }
+}

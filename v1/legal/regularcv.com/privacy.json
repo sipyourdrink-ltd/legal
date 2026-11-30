@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "site": "regularcv.com",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Privacy · regularcv.com",
+      "title": "Privacy — in plain words",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Exact retention windows, local-first parsing, cookie and KV disclosures, and immediate self-service deletion on regularcv.com.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Who operates regularcv.com and voluntary provision",
+          "paragraphs": [
+            "regularcv.com is operated by Alex Chernysh, an individual in Haifa, Israel (data controller). Privacy and data-rights contact: hey@sipyourdrink.ltd.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "regularcv.com has no user accounts, no advertising, no tracking cookies, and no usage analytics. Only two external infrastructure providers touch operational data: Cloudflare (hosting, ephemeral KV/Durable Object state, and optional Turnstile bot check) and Resend (sending your single-use download link from regularcv.com <noreply@regularcv.com>).",
+            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): you have no statutory obligation to provide any personal data. Importing and editing a CV run locally in your browser without entering an email address; providing an email address on the download step is voluntary (GDPR Art. 6(1)(b) to deliver the requested export), and if you choose not to provide one, we simply cannot email a clean download link."
+          ]
+        },
+        {
+          "id": "local-editing-and-previews",
+          "heading": "2. Local importing, browser storage, and live previews",
+          "paragraphs": [
+            "Plain text, JSON Resume, PDF, and LinkedIn ZIP parsing happen locally inside your browser. Your CV stays in volatile browser memory unless you explicitly click Save draft in browser, which writes your draft to your browser's localStorage under the key regularcv_cv_draft_v1 on your device (clicking Forget everything wipes it immediately). Interactive layout demos may also remember a mute/sound toggle in localStorage under v3sound.",
+            "When you open a watermarked layout preview, your current draft (capped at 256 KB) is sent over HTTPS to our Cloudflare Worker solely to render the HTML preview in memory; preview requests are not saved to storage."
+          ]
+        },
+        {
+          "id": "download-links-and-cookies",
+          "heading": "3. Download links: exact storage keys, cookie, and TTLs",
+          "paragraphs": [
+            "When you request a clean single-use download link (GDPR Art. 6(1)(b) service delivery and Art. 6(1)(f) abuse prevention), the Cloudflare Worker stores only short-lived records with automatic expiry:"
+          ],
+          "bullets": [
+            "Your CV draft (Cloudflare KV draft:{id}, 24-hour TTL): the CV fields you entered (including any contact details inside your CV), chosen layout IDs, and layout seed, stored for up to 24 hours and then deleted automatically.",
+            "Single-use link token (Cloudflare KV, 15-minute TTL): your email address paired with a SHA-256 hash of the random one-time link token for up to 15 minutes; deleted immediately when you click the link (and replaced for 1 hour by a consumed-token marker holding no email address). The raw link token is never stored.",
+            "Strictly necessary download session cookie (aj_session, 30-minute TTL): clicking your confirmation link sets an HttpOnly; Secure; SameSite=Lax HS256-signed cookie named aj_session in your browser for 30 minutes (carrying your email address and draftId) alongside a 30-minute server session record (session:{jti}, holding a SHA-256 hash of your email and export count up to 60).",
+            "Abuse rate-limit counters (Cloudflare Durable Object RateLimiterDO, 1-hour TTL): a SHA-256 hash of your email address (3/hour limit) and IP address (10/hour download limit; 120/minute preview limit) with a request count, deleted automatically after 1 hour. Note: an unsalted SHA-256 hash is not encryption — someone who already knows your address could compute the matching hash.",
+            "Transactional email delivery (Resend): your email address is used solely to send your single-use download link via Resend, Inc. from regularcv.com <noreply@regularcv.com>. Resend retains delivery metadata (recipient, subject, delivery status) under its own operational retention schedule. Your data is never sold, shared with data brokers, or used for marketing email."
+          ]
+        },
+        {
+          "id": "cloudflare-turnstile-and-player",
+          "heading": "4. Cloudflare, Turnstile bot defense, and colophon radio",
+          "paragraphs": [
+            "Cloudflare, Inc. processes your IP address and HTTP request headers to deliver the site and mitigate attacks, keeping aggregate traffic metrics. Even if Cloudflare attempts to inject a browser analytics script at the edge, regularcv.com sends a strict Content-Security-Policy that blocks external analytics scripts from loading or running.",
+            "On builds with bot protection enabled, the download-link step loads Cloudflare Turnstile from challenges.cloudflare.com (GDPR Art. 6(1)(f) bot mitigation). Turnstile evaluates browser signals and your IP address under Cloudflare's Turnstile Privacy Addendum without puzzles; our Worker verifies the one-time token with Cloudflare and stores neither the token nor your raw IP. Turnstile is never loaded on editing or preview steps.",
+            "Where the colophon includes the optional Patefona radio strip (<audio preload=\"none\">), zero audio or status requests are sent until you press Play, which streams audio directly from patefona.com (operated by Alex Chernysh on Netcup EU)."
+          ]
+        },
+        {
+          "id": "deleting-data-and-transfers",
+          "heading": "5. Deleting your data immediately and international transfers",
+          "paragraphs": [
+            "Click Forget me on the Download page (or Forget everything in the editor) at any time to immediately delete your saved KV draft and active server session, clear the aj_session cookie, and wipe regularcv_cv_draft_v1 from localStorage. One-hour hashed rate-limit counters cannot be cleared manually so rate limits remain effective, and expire automatically within 60 minutes.",
+            "International transfers to Cloudflare, Inc. (EU/US) and Resend, Inc. (US) are safeguarded under the EU-US Data Privacy Framework and European Commission Standard Contractual Clauses (SCCs)."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "6. Your privacy rights and policy updates",
+          "paragraphs": [
+            "Under the GDPR (Articles 15–22 and Article 21) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you may request access to, correction of, deletion of, restriction of, or a copy of personal data held about you by emailing hey@sipyourdrink.ltd. We respond within 30 days (note that server drafts expire automatically within 24 hours unless already deleted via Forget me).",
+            "You also have the right to lodge a complaint with your local EU/EEA or UK data-protection supervisory authority, or in Israel with the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il). Changes to this policy update the dates at the top of this page."
+          ]
+        }
+      ]
+    }
+  }
+}

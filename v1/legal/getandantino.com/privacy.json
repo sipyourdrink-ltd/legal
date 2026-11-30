@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "site": "getandantino.com",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "alex@alexchernysh.com",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "ru",
+    "he"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Privacy · getandantino.com",
+      "title": "Privacy Policy",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "What getandantino.com collects for the double opt-in waitlist, Cloudflare and Resend roles, website vs Mac app boundary, and your GDPR and Israeli PPL rights.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Data controller and voluntary provision",
+          "paragraphs": [
+            "getandantino.com is operated by Alex Chernysh, an individual in Haifa, Israel (data controller). Contact for any data or privacy question: alex@alexchernysh.com.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): you have no statutory obligation to provide personal data when visiting getandantino.com or downloading the test build. Submitting your email address to the waitlist form (GDPR Art. 6(1)(a) consent) is voluntary; without it you can browse the site and download the test DMG normally, though we cannot email you launch updates."
+          ]
+        },
+        {
+          "id": "what-we-collect",
+          "heading": "2. What we collect",
+          "paragraphs": [
+            "getandantino.com processes only the minimal fields required for the waitlist and page delivery:"
+          ],
+          "bullets": [
+            "Waitlist email address (POST /api/subscribe): Stored as a contact in our Resend audience marked unsubscribed: true until you click the confirmation link; clicking the link clears that mark so you receive launch updates. The page language you selected (ru, en, or he) is used once to choose the language of the confirmation email and is not stored on the server; a hidden honeypot field (website) silently discards automated bot posts without storing data.",
+            "Confirmation email and URL signature (GET /api/confirm): Sent via Resend with an HMAC-SHA256 signature of your email address. When you click the confirmation link, your email address and signature form part of the HTTPS request URL handled by Cloudflare Pages Functions.",
+            "Aggregate waitlist counter (GET /api/count): The landing page displays the total count of confirmed waitlist contacts; the server counts confirmed entries and returns only a single number, never email addresses.",
+            "Browser language preference: Your selected UI language is stored locally in your browser under localStorage['andantino-lang']. It stays on your device and is never sent to servers except once if you submit the waitlist form.",
+            "Host logs and optional Patefona radio strip: Cloudflare processes request URLs, IP addresses, and HTTP headers under GDPR Art. 6(1)(f) to serve pages and block attacks under Cloudflare's retention rules. Where the footer displays the optional Patefona radio strip (<audio preload=\"none\">), zero audio or status requests are made until you press Play, which streams audio directly from patefona.com (operated by Alex Chernysh on Netcup EU)."
+          ]
+        },
+        {
+          "id": "retention-and-exclusions",
+          "heading": "3. Retention, what we do not have, and Mac app boundary",
+          "paragraphs": [
+            "Retention: Confirmed waitlist addresses (and unconfirmed addresses, which remain marked unsubscribed: true and receive nothing further) stay in Resend until you unsubscribe via any launch email or write to alex@alexchernysh.com requesting deletion, upon which the contact record is permanently deleted.",
+            "What the site does not have: Zero cookies, zero usage analytics, zero advertising trackers, zero external fonts, and zero third-party marketing scripts. Cloudflare may inject a same-origin email-obfuscation helper script that sets no cookies and tracks nothing.",
+            "Website vs Mac app boundary: This policy covers getandantino.com, the waitlist, and downloading the test DMG. Inside the Andantino macOS application itself, OCR, indexing, and search run locally on your Mac and your documents are not uploaded to our servers."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "4. Service providers and international transfers",
+          "paragraphs": [
+            "Nothing is sold or shared with data brokers. Only two processors handle website data:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (EU/US): Static hosting, CDN, DDoS protection, and Pages Functions (safeguarded under the EU-US Data Privacy Framework and Standard Contractual Clauses).",
+            "Resend, Inc. (United States): Waitlist audience storage and confirmation email delivery, including standard delivery logs (recipient, subject, delivery status) under Standard Contractual Clauses."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "5. Your privacy rights, supervisory authorities, and updates",
+          "paragraphs": [
+            "Under the GDPR (Articles 7(3), 15–22, and 21) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you can withdraw consent or request access to, correction of, deletion of, restriction of, or a copy of data held on you. Email alex@alexchernysh.com from (or naming) the address you signed up with and we will respond within 30 days; writing to leave the list permanently deletes your address.",
+            "You may also lodge a complaint with your local EU/EEA or UK data-protection supervisory authority, or in Israel with the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il). If this policy changes, the dates at the top move."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": "ltr",
+      "eyebrow": "Конфиденциальность · getandantino.com",
+      "title": "Политика конфиденциальности",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
+      "summary": "Что getandantino.com хранит при записи в лист ожидания, роли Cloudflare и Resend, граница между сайтом и Mac-приложением и ваши права по GDPR и закону Израиля.",
+      "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Контролёр данных и добровольность",
+          "paragraphs": [
+            "За обработку персональных данных на getandantino.com отвечает частное лицо Алекс Черныш (Alex Chernysh, Хайфа, Израиль). По любому вопросу о данных: alex@alexchernysh.com.",
+            "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+            "Уведомление по ст. 11 Закона Израиля о защите приватности 5741-1981 (Поправка 13): закон не обязывает вас сообщать персональные данные при посещении getandantino.com или скачивании тестовой сборки. Указание почты в форме листа ожидания (согласие по ст. 6(1)(a) GDPR) полностью добровольно; без него сайт и скачивание тестового DMG остаются открытыми, но мы не сможем прислать уведомление о выходе релиза."
+          ]
+        },
+        {
+          "id": "what-we-collect",
+          "heading": "2. Что мы собираем",
+          "paragraphs": [
+            "Сайт обрабатывает только минимальные данные для листа ожидания и отдачи страниц:"
+          ],
+          "bullets": [
+            "Адрес электронной почты из формы листа ожидания (POST /api/subscribe): сохраняется как контакт в сервисе Resend со статусом «отписан» (unsubscribed: true), пока вы не нажмёте ссылку подтверждения; после клика пометка снимается. Выбранный язык страницы (ru, en, he) используется один раз для выбора языка письма подтверждения и на сервере не сохраняется; скрытое поле website отсекает ботов без сохранения данных.",
+            "Письмо подтверждения и подпись в ссылке (GET /api/confirm): отправляется через Resend и содержит ваш адрес и HMAC-SHA256 подпись. При переходе по ссылке адрес и подпись передаются в URL HTTPS-запроса, обрабатываемого функциями Cloudflare Pages.",
+            "Счётчик листа ожидания (GET /api/count): сервер подсчитывает подтверждённые контакты и возвращает браузеру только одно целое число без адресов почты.",
+            "Выбор языка интерфейса: сохраняется локально в браузере под ключом localStorage['andantino-lang'], остаётся на вашем устройстве и никуда не передаётся.",
+            "Журналы хостинга и опциональный плеер Патефоны: Cloudflare обрабатывает URL, IP-адрес и заголовки браузера (ст. 6(1)(f) GDPR) для доставки страниц и защиты от атак по собственным срокам хранения. Опциональный радиоплеер в подвале (<audio preload=\"none\">) не делает сетевых запросов до нажатия Play, после чего воспроизводит эфир с patefona.com (оператор — Алекс Черныш, серверы Netcup в ЕС)."
+          ]
+        },
+        {
+          "id": "retention-and-exclusions",
+          "heading": "3. Сроки хранения, чего на сайте нет и граница с Mac-приложением",
+          "paragraphs": [
+            "Сроки хранения: подтверждённый адрес (как и неподтверждённый адрес со статусом unsubscribed: true, на который письма больше не отправляются) остаётся в списке Resend до отписки по ссылке в будущем релизном письме или до вашего запроса на удаление по адресу alex@alexchernysh.com (после чего контакт удаляется полностью).",
+            "Чего на сайте нет: нет cookie, аналитики, рекламных трекеров, внешних шрифтов и маркетинговых скриптов. Cloudflare может подключать с этого же домена служебный скрипт маскировки почтовых ссылок, который не использует cookie и ничего не отслеживает.",
+            "Граница между сайтом и приложением: настоящая политика описывает сайт getandantino.com, лист ожидания и скачивание тестовой сборки. В самом приложении Andantino для macOS распознавание текста (OCR), индексация и поиск выполняются локально на вашем Mac без загрузки ваших документов на наши серверы."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "4. Сторонние сервисы и трансграничная передача",
+          "paragraphs": [
+            "Данные никогда не продаются. Обработку обеспечивают только два провайдера:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (ЕС/США): хостинг статики, CDN, защита от атак и серверные функции Pages Functions (EU-US Data Privacy Framework и Стандартные договорные оговорки ЕС — SCCs).",
+            "Resend, Inc. (США): хранение списка ожидания и отправка писем подтверждения, включая технические журналы доставки (получатель, тема, статус) на базе Стандартных договорных оговорок (SCCs)."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "5. Ваши права, надзорные органы и изменения",
+          "paragraphs": [
+            "По GDPR (ст. 7(3), 15–22 и 21) и Закону Израиля о защите приватности 5741-1981 (ст. 13–14 — זכות עיון, תיקון ומחיקה) вы можете отозвать согласие или запросить доступ к своим данным, их исправление, удаление, ограничение обработки или копию. Напишите на alex@alexchernysh.com с указанного при записи адреса — мы ответим в течение 30 дней и при запросе на выход полностью удалим адрес из списка.",
+            "Вы также вправе подать жалобу в надзорный орган по защите данных в ЕС/ЕЭЗ или Великобритании либо в Управление по защите приватности Израиля (הרשות להגנת הפרטיות, gov.il). При обновлении политики даты вверху страницы меняются."
+          ]
+        }
+      ]
+    },
+    "he": {
+      "lang": "he",
+      "dir": "rtl",
+      "eyebrow": "פרטיות · getandantino.com",
+      "title": "מדיניות פרטיות",
+      "updatedLabel": "תאריך תחילה: 2026-12-02 · עודכן לאחרונה: 2026-11-30",
+      "summary": "איזה מידע נאסף באתר getandantino.com לצורך רשימת ההמתנה, תפקידי Cloudflare ו-Resend, ההפרדה מאפליקציית ה-Mac וזכויותיכם לפי ה-GDPR וחוק הגנת הפרטיות.",
+      "operatorDisclosure": "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. בעל השליטה במידע ומסירה מרצון",
+          "paragraphs": [
+            "האתר getandantino.com מופעל על ידי אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל (בעל השליטה במאגר המידע). לכל פנייה בנושא פרטיות ומידע: alex@alexchernysh.com.",
+            "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+            "הודעה לפי סעיף 11 לחוק הגנת הפרטיות, התשמ\"א-1981 (כולל תיקון 13): לא חלה עליכם חובה חוקית למסור מידע אישי בעת גלישה באתר או הורדת גרסת הבדיקה. מסירת כתובת האימייל בטופס רשימת ההמתנה (בהסכמתכם לפי סעיף 6(1)(a) ל-GDPR) נעשית מרצונכם החופשי; בלעדיה ניתן לגלוש באתר ולהוריד את קובץ ה-DMG לבדיקה, אך לא נוכל לשלוח לכם הודעה על השקת האפליקציה."
+          ]
+        },
+        {
+          "id": "what-we-collect",
+          "heading": "2. איזה מידע אנו אוספים",
+          "paragraphs": [
+            "האתר מעבד רק את הנתונים המזעריים הנדרשים לרשימת ההמתנה ולהגשת הדפים:"
+          ],
+          "bullets": [
+            "כתובת אימייל בטופס רשימת ההמתנה (POST /api/subscribe): נשמרת כאיש קשר ב-Resend כשהיא מסומנת כמבוטלת (unsubscribed: true) עד שתלחצו על קישור האישור; הלחיצה מסירה את הסימון. שפת הדף שבחרתם (ru, en או he) משמשת פעם אחת לבחירת שפת מייל האישור ואינה נשמרת בשרת; שדה מלכודת נסתר לבוטים (website) מסנן פניות ספאם ללא שמירת מידע.",
+            "מייל האישור והחתימה בקישור (GET /api/confirm): נשלח דרך Resend עם חתימת HMAC-SHA256 של כתובתכם. בעת הלחיצה על הקישור, הכתובת והחתימה נכללות בכתובת ה-HTTPS שמטופלת ב-Cloudflare Pages Functions.",
+            "מונה רשימת ההמתנה (GET /api/count): הדף מציג את מספר הכתובות המאושרות בלבד; השרת מחשב את המספר ומחזיר מספר שלם בלבד ללא כתובות אימייל.",
+            "שפת הממשק בדפדפן: נשמרת מקומית בדפדפן תחת המפתח localStorage['andantino-lang'], נשארת במכשירכם בלבד ואינה נשלחת לשום שרת.",
+            "יומני אירוח ונגן הרדיו האופציונלי: Cloudflare מעבדת כתובת בקשה, כתובת IP וכותרות דפדפן (סעיף 6(1)(f) ל-GDPR) לצורך הגשת האתר והגנה מתקיפות לפי מדיניות השמירה שלה. נגן הרדיו האופציונלי של Patefona בתחתית העמוד (<audio preload=\"none\">) אינו מבצע בקשות רשת לפני לחיצה על Play, ולאחריה מזרים שמע ישירות מ-patefona.com (בבעלות אלכס צ'רניש, שרתי Netcup באיחוד האירופי)."
+          ]
+        },
+        {
+          "id": "retention-and-exclusions",
+          "heading": "3. משך שמירה, מה אין באתר וההפרדה מאפליקציית ה-Mac",
+          "paragraphs": [
+            "משך שמירה: כתובת מאושרת (וכן כתובת שלא אושרה המסומנת unsubscribed: true ושאינה מקבלת דיוור) נשארת ברשימה ב-Resend עד להסרה בקליק ממייל השקה עתידי או עד לפנייה ל-alex@alexchernysh.com בבקשה למחיקה מלאה.",
+            "מה אין באתר: אין עוגיות (cookies), אין כלי אנליטיקה, אין מעקבי פרסום, אין גופנים חיצוניים ואין סקריפטים שיווקיים. Cloudflare עשויה להוסיף מאותו דומיין סקריפט הגנה על כתובות מייל שאינו מציב עוגיות ואינו עוקב אחר גולשים.",
+            "הפרדה מאפליקציית ה-Mac: מדיניות זו מכסה את האתר getandantino.com, רשימת ההמתנה והורדת קובץ הבדיקה בלבד. באפליקציית Andantino ל-macOS עצמה, זיהוי הטקסט (OCR), האינדוקס והחיפוש רצים מקומית על ה-Mac שלכם והמסמכים שלכם אינם מועלים לשרתים שלנו."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "4. ספקי שירות והעברות מידע בינלאומיות",
+          "paragraphs": [
+            "איננו מוכרים מידע אישי לצדדים שלישיים. שני ספקי תשתית בלבד מעבדים מידע עבור האתר:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (האיחוד האירופי / ארה\"ב): אירוח האתר, CDN, הגנת סייבר ופונקציות שרת (בכפוף למסגרת ה-EU-US Data Privacy Framework ולסעיפים החוזיים הסטנדרטיים — SCCs).",
+            "Resend, Inc. (ארה\"ב): ניהול רשימת ההמתנה ומשלוח מייל האישור, לרבות רישומי מסירה טכניים (נמען, נושא, סטטוס מסירה) בכפוף ל-SCCs."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "5. הזכויות שלכם, רשויות פיקוח ושינויים",
+          "paragraphs": [
+            "לפי ה-GDPR (סעיפים 7(3), 15–22 ו-21) וחוק הגנת הפרטיות, התשמ\"א-1981 (סעיפים 13–14 — זכות עיון, תיקון ומחיקה), באפשרותכם לבטל את הסכמתכם או לבקש עיון במידע שעליכם, תיקונו, מחיקתו, הגבלת עיבודו או קבלת עותק ממנו. שלחו פנייה ל-alex@alexchernysh.com מהכתובת שבה נרשמתם ונשיב בתוך 30 יום; בקשת הסרה תמחק את הכתובת לצמיתות.",
+            "כמו כן עומדת לכם הזכות להגיש תלונה לרשות להגנת מידע במדינתכם באיחוד האירופי/בריטניה, ובישראל — לרשות להגנת הפרטיות (gov.il). אם מדיניות זו תשתנה, התאריכים בראש הדף יתעדכנו."
+          ]
+        }
+      ]
+    }
+  }
+}

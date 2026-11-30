@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "site": "sipyourdrink.ltd",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Privacy · sipyourdrink.ltd",
+      "title": "Privacy Policy",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "What sipyourdrink.ltd records, which processors handle traffic and email routing, and your GDPR and Israeli Privacy Protection Law rights.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Data controller and voluntary use",
+          "paragraphs": [
+            "sipyourdrink.ltd is operated by Alex Chernysh, an individual in Haifa, Israel, who acts as the data controller for personal data processed in connection with this website. Privacy contact: hey@sipyourdrink.ltd.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (as amended by Amendment 13): you have no statutory obligation to provide personal data when visiting sipyourdrink.ltd. The site has no sign-up forms or user accounts. Writing to hey@sipyourdrink.ltd or pressing Play on the optional radio strip is entirely voluntary; if you choose not to email us or start the stream, you can browse the entire site normally, though we cannot reply to an enquiry you do not send or play audio."
+          ]
+        },
+        {
+          "id": "what-we-collect",
+          "heading": "2. What we collect and why",
+          "paragraphs": [
+            "We process minimal technical data under GDPR Article 6(1)(f) (legitimate interests in operating, securing, and measuring aggregate site reach without invasive tracking) and Article 6(1)(b) (responding when you contact us or request an audio stream):"
+          ],
+          "bullets": [
+            "Cookieless pageview and click events (self-hosted Umami): Pages load our self-hosted Umami script from analytics.bernstein.run (hosted on our own Netcup server in the European Union). It sets no cookies, reads no cookies, creates no cross-day visitor profile, and stores no raw IP addresses (your IP is used only transiently in memory at request time to derive coarse country and city). Each request sends the site ID, page URL, referrer URL, document title, browser language, screen dimensions, and — when you click an outbound link or mail link — a static link label (such as github-hero-out-click, bernstein-out-click, bernstein-gh-out-click, regularcv-out-click, regularcv-gh-out-click, patefona-out-click, andantino-out-click, glyphshift-out-click, alexchernysh-out-click, github-out-click, or email-mailto-click). Aggregate records older than 24 months are deleted. Note: the current script tag on sipyourdrink.ltd does not enable data-do-not-track, so a browser Do Not Track header alone does not suppress requests unless you block analytics.bernstein.run in your browser or content blocker.",
+            "Email correspondence, if you write to us: Clicking hey@sipyourdrink.ltd opens your own mail client. Messages sent to that address pass through Cloudflare Email Routing and forward to a mailbox read solely by Alex Chernysh. We keep your message and email address only to read and reply to your enquiry and never add you to a mailing list unless you explicitly ask.",
+            "Optional inline Patefona radio strip: The footer player renders <audio preload=\"none\"> and initiates an audio stream from patefona.com (operated by Alex Chernysh on Netcup EU behind Cloudflare) when you press Play. Streaming audio exposes your IP address and standard HTTP request headers to Cloudflare and the patefona.com server solely to deliver the live MP3 stream; it sets no cookies or browser storage on sipyourdrink.ltd.",
+            "Short-lived server logs: Our reverse proxy on Netcup (EU) keeps minimal access logs for outage recovery and abuse mitigation. Rotated log files are deleted after 14 days (maximum retention roughly 21 days). Each entry records the requested path, HTTP status, response size, user agent, and network-truncated IP address (last 8 bits of IPv4 /24 and last 80 bits of IPv6 /48 removed). Referrer headers are not logged, and logs are never joined to other identifiers."
+          ]
+        },
+        {
+          "id": "what-we-do-not-collect",
+          "heading": "3. What we do not collect",
+          "paragraphs": [
+            "sipyourdrink.ltd sets no cookies, writes nothing to localStorage or sessionStorage, and runs no advertising trackers, Google Analytics, Meta pixels, session replay scripts, or browser/canvas fingerprinting. Fonts are self-hosted on this domain so loading pages sends no requests to third-party font CDNs. Although Cloudflare sits in front of the domain (and legacy Content-Security-Policy headers may list static.cloudflareinsights.com until removed), the site's application code loads no Cloudflare Browser Insights beacon."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "4. Service providers and international transfers",
+          "paragraphs": [
+            "We do not sell or rent personal data. External infrastructure providers process technical data strictly as needed to deliver the site and route email:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (EU/US edge network): CDN, DDoS protection, reverse proxy, and Cloudflare Email Routing for hey@sipyourdrink.ltd. Cross-border transfers rely on the EU-US Data Privacy Framework and European Commission Standard Contractual Clauses (SCCs).",
+            "Netcup GmbH (Germany/Austria, European Union): Origin server hosting for sipyourdrink.ltd, analytics.bernstein.run, and patefona.com. Transfers from Israel to the EU rely on Israel's adequacy recognition of EEA data-protection standards.",
+            "Linked destinations: Following outbound links to bernstein.run, regularcv.com, patefona.com, getandantino.com, glyphshift.app, alexchernysh.com, or github.com takes you to those respective sites under their own privacy notices."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "5. Your privacy rights and supervisory authorities",
+          "paragraphs": [
+            "Under the GDPR (Articles 15–22 and Article 21) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14, including the statutory right to inspect and correct data held in a database — זכות עיון ותיקון מידע), you may request access to, rectification of, erasure of, restriction of, or a portable copy of personal data we hold about you, or object to processing based on legitimate interests.",
+            "Send requests to hey@sipyourdrink.ltd and we will respond within 30 days. Because server and analytics logs hold no names or email addresses, please mention the approximate date and page visited if your request concerns visit records.",
+            "If you believe your privacy rights have been infringed, you have the right to lodge a complaint with your local EU/EEA or UK data-protection supervisory authority, or in Israel with the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il)."
+          ]
+        },
+        {
+          "id": "changes",
+          "heading": "6. Changes to this policy",
+          "paragraphs": [
+            "If this Privacy Policy changes, the effective and last-updated dates at the top of this page move."
+          ]
+        }
+      ]
+    }
+  }
+}

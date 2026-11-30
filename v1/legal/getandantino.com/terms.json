@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "site": "getandantino.com",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "alex@alexchernysh.com",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "ru",
+    "he"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · getandantino.com",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Terms for getandantino.com: waitlist signup, ad-hoc signed macOS test build download, acceptable use, and governing law.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope and operator",
+          "paragraphs": [
+            "These Terms of Use cover the getandantino.com website, the Andantino waitlist, the optional colophon radio strip, and the download of the Andantino macOS test build. The site is operated by Alex Chernysh, an individual in Haifa, Israel; these terms form an agreement directly between you and him.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle)."
+          ]
+        },
+        {
+          "id": "waitlist",
+          "heading": "2. The waitlist",
+          "paragraphs": [
+            "Joining the waitlist means you ask to be notified by email when the commercial macOS release of Andantino is ready to install. It is not a purchase, pre-order, or binding price reservation. getandantino.com takes no payments, and any pricing shown on the landing page is indicative."
+          ]
+        },
+        {
+          "id": "test-build",
+          "heading": "3. The macOS test build",
+          "paragraphs": [
+            "The downloadable preview DMG (Andantino-0.1.0.dmg) is provided free of charge \"as is\" so you can evaluate the interface and local search workflow, and may contain bugs or incomplete features. We may update or remove the test build at any time. Because the preview build is ad-hoc signed rather than Apple-notarized, first launch on macOS uses Finder's context-menu Open action as explained on the download page. Any future paid or notarized release will ship under its own desktop software licence."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. What you cannot do",
+          "paragraphs": [
+            "When using getandantino.com, you must not:"
+          ],
+          "bullets": [
+            "Enter another person's email address in the waitlist form without their knowledge and consent.",
+            "Overload the website or /api/* waitlist functions with automated requests, or send malicious traffic.",
+            "Present the site's copy, Andantino name, visual marks, or custom Sisyphus 404 artwork as your own."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. No warranty and limitation of liability",
+          "paragraphs": [
+            "The website, optional colophon Patefona radio strip (preload=\"none\", streaming from patefona.com on Play), and macOS test build are provided \"as is\" without warranties of any kind. To the maximum extent permitted by law, Alex Chernysh is not liable for consequences of using them, including lost time or data. Nothing here limits statutory rights that cannot be waived under applicable law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision is held unenforceable, the remaining provisions remain in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Changes and contact",
+          "paragraphs": [
+            "If these terms change, the effective and last-updated dates at the top move. Continued use after an update takes effect means you accept the change.",
+            "Questions, complaints, or deletion requests: alex@alexchernysh.com."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": "ltr",
+      "eyebrow": "Условия · getandantino.com",
+      "title": "Условия использования",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
+      "summary": "Условия использования getandantino.com: лист ожидания, скачивание тестовой сборки Andantino для macOS, ограничения и применимое право.",
+      "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. О чём эти условия и кто оператор",
+          "paragraphs": [
+            "Настоящие условия относятся к сайту getandantino.com, листу ожидания, опциональному радиоплееру в подвале и скачиванию тестовой сборки Andantino для macOS. Сайт ведёт частное лицо Алекс Черныш (Alex Chernysh, Хайфа, Израиль); условия заключаются напрямую между вами и им.",
+            "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub)."
+          ]
+        },
+        {
+          "id": "waitlist",
+          "heading": "2. Лист ожидания",
+          "paragraphs": [
+            "Запись в лист ожидания означает вашу просьбу прислать уведомление по почте, когда основная версия Andantino будет готова к установке. Это не покупка, не предзаказ и не фиксация цены. Сайт не принимает платежей; цены на главной странице носят ориентировочный характер."
+          ]
+        },
+        {
+          "id": "test-build",
+          "heading": "3. Тестовая сборка для macOS",
+          "paragraphs": [
+            "Тестовый образ (Andantino-0.1.0.dmg) предоставляется бесплатно «как есть» для знакомства с приложением и может содержать ошибки или незавершённые функции. Мы можем обновить или снять тестовую сборку с сайта в любой момент. Поскольку тестовая сборка подписана ad-hoc (без нотаризации Apple), при первом запуске на macOS её открывают через контекстное меню Finder («Открыть»), как описано на странице. Будущий коммерческий релиз будет сопровождаться собственным лицензионным соглашением приложения."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. Что нельзя делать",
+          "paragraphs": [
+            "При использовании getandantino.com запрещается:"
+          ],
+          "bullets": [
+            "Отправлять в форму листа ожидания чужие адреса электронной почты без ведома и согласия их владельцев.",
+            "Перегружать сайт и серверные функции /api/* автоматическими запросами или отправлять вредоносный трафик.",
+            "Выдавать тексты, название Andantino, графику или иллюстрацию 404 (Сизиф) за собственные материалы."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. Отказ от гарантий и ограничение ответственности",
+          "paragraphs": [
+            "Сайт, опциональный радиоплеер Патефоны в подвале (preload=\"none\", подключающийся к patefona.com только по нажатию Play) и тестовая сборка предоставляются «как есть», без каких-либо гарантий. В пределах, допустимых законом, Алекс Черныш не отвечает за последствия их использования, включая потерянное время или данные. Это не ограничивает права, от которых нельзя отказаться по закону."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Применимое право и подсудность",
+          "paragraphs": [
+            "Настоящие условия регулируются правом Государства Израиль без учёта коллизионных норм. Споры подлежат рассмотрению исключительно в компетентных судах города Хайфа (Израиль), за исключением случаев, когда императивные нормы о защите прав потребителей или персональных данных страны вашего проживания предоставляют вам неотчуждаемое право обратиться в местный суд или опираться на обязательные местные гарантии. Недействительность отдельного положения не влияет на действительность остальных условий."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Изменения и связь",
+          "paragraphs": [
+            "При изменении условий даты вверху страницы обновляются. Продолжая пользоваться сайтом после вступления изменений в силу, вы принимаете новую редакцию.",
+            "Вопросы, жалобы и запросы об удалении данных: alex@alexchernysh.com."
+          ]
+        }
+      ]
+    },
+    "he": {
+      "lang": "he",
+      "dir": "rtl",
+      "eyebrow": "תנאי שימוש · getandantino.com",
+      "title": "תנאי שימוש",
+      "updatedLabel": "תאריך תחילה: 2026-12-02 · עודכן לאחרונה: 2026-11-30",
+      "summary": "תנאי השימוש באתר getandantino.com: רשימת ההמתנה, הורדת גרסת הבדיקה ל-macOS, שימוש מותר ודין חל.",
+      "operatorDisclosure": "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. היקף ומפעיל האתר",
+          "paragraphs": [
+            "תנאי שימוש אלה חלים על האתר getandantino.com, על רשימת ההמתנה של Andantino, על נגן הרדיו האופציונלי בתחתית העמוד ועל הורדת גרסת הבדיקה של Andantino ל-macOS. האתר מופעל על ידי אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, והתנאים הם הסכם ישיר בינכם לבינו.",
+            "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub)."
+          ]
+        },
+        {
+          "id": "waitlist",
+          "heading": "2. רשימת ההמתנה",
+          "paragraphs": [
+            "הרשמה לרשימת ההמתנה פירושה בקשה לקבל הודעת אימייל כאשר הגרסה המסחרית של Andantino תהיה זמינה להתקנה. אין מדובר ברכישה, בהזמנה מוקדמת מחייבת או בהתחייבות למחיר. האתר אינו גובה תשלומים, והמחירים המוצגים בדף הם להערכה בלבד."
+          ]
+        },
+        {
+          "id": "test-build",
+          "heading": "3. גרסת הבדיקה ל-macOS",
+          "paragraphs": [
+            "קובץ הבדיקה להורדה (Andantino-0.1.0.dmg) ניתן בחינם כמות שהוא (\"as is\") לצורך התנסות ראשונית, ועלול להכיל שגיאות או תכונות חלקיות. אנו רשאים לעדכן או להסיר את גרסת הבדיקה מהאתר בכל עת. מאחר שגרסת הבדיקה חתומה בחתימת ad-hoc (ולא עברה נוטריזציה של Apple), בהפעלה הראשונה ב-macOS פותחים אותה דרך תפריט ההקשר ב-Finder כפי שמוסבר בדף. כל גרסה מסחרית עתידית תלווה ברישיון שימוש ייעודי לתוכנה."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. שימוש אסור",
+          "paragraphs": [
+            "בעת השימוש באתר getandantino.com חל איסור:"
+          ],
+          "bullets": [
+            "להזין בטופס רשימת ההמתנה כתובות אימייל של אנשים אחרים ללא ידיעתם והסכמתם.",
+            "להעמיס על האתר או על פונקציות השרת (/api/*) בבקשות אוטומטיות או לשלוח תעבורה זדונית.",
+            "להציג את הטקסטים, השם Andantino, הסימנים הגרפיים או איור ה-404 (סיזיפוס) כשלכם."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. העדר אחריות והגבלת חבות",
+          "paragraphs": [
+            "האתר, נגן הרדיו האופציונלי של Patefona בתחתית העמוד (preload=\"none\", המתחבר ל-patefona.com רק בלחיצה על Play) וגרסת הבדיקה ניתנים כמות שהם, ללא אחריות מכל סוג. במידה המרבית המותרת לפי דין, אלכס צ'רניש לא יישא באחריות לנזקים עקיפים או תוצאתיים הנובעים מהשימוש בהם, לרבות אובדן זמן או נתונים. אין באמור כדי לגרוע מזכויות קוגנטיות שאינן ניתנות להתניה לפי חוק."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. דין חל וסמכות שיפוט",
+          "paragraphs": [
+            "על תנאים אלה יחולו דיני מדינת ישראל בלבד, ללא תחולה לכללי ברירת הדין. סמכות השיפוט הבלעדית בכל מחלוקת הנובעת מתנאים אלה או מהשימוש באתר נתונה לבתי המשפט המוסמכים בחיפה, ישראל, אלא אם הוראות קוגנטיות של דיני הגנת הצרכן או הגנת הפרטיות במדינת מגוריכם מקנות לכם זכות שאינה ניתנת להתניה לפנות לערכאות המקומיות או להסתמך על הגנות חובה מקומיות. אם סעיף כלשהו ייקבע כבלתי אכיף, יתר הסעיפים יעמדו בתוקפם."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. שינויים ויצירת קשר",
+          "paragraphs": [
+            "אם תנאים אלה ישתנו, תאריכי התחילה והעדכון בראש הדף יתעדכנו. המשך שימוש באתר לאחר כניסת השינוי לתוקף מהווה הסכמה לנוסח המעודכן.",
+            "לשאלות, תלונות או בקשות מחיקה: alex@alexchernysh.com."
+          ]
+        }
+      ]
+    }
+  }
+}

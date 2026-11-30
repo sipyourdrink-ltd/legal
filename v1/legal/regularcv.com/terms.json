@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "site": "regularcv.com",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · regularcv.com",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Plain-English terms for the regularcv.com CV layout builder: user content ownership, accuracy responsibility, rate limits, and ephemeral storage.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope and operator",
+          "paragraphs": [
+            "These Terms of Use govern the hosted regularcv.com web application, its preview and single-use download-link Cloudflare Worker endpoints, and its optional colophon radio strip. regularcv.com is operated by Alex Chernysh, an individual in Haifa, Israel.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "The regularcv source code published at github.com/sipyourdrink-ltd/regularcv is open-source software licensed under the Apache License, Version 2.0; that licence governs self-hosting and code reuse, while these Terms govern use of the hosted regularcv.com service."
+          ]
+        },
+        {
+          "id": "your-content-and-accuracy",
+          "heading": "2. Your content and accuracy responsibility",
+          "paragraphs": [
+            "Your CV stays yours: you retain 100% ownership of all text, employment history, JSON Resume files, PDFs, or LinkedIn exports you import or type into regularcv.com, as well as every HTML, JSON Resume, or recipe file you export. Alex Chernysh claims no ownership or licence over your CV content beyond the transient technical processing needed to render previews and serve your requested download link.",
+            "Accuracy is yours to verify: regularcv layouts are deterministic templates designed never to fabricate employers or metrics, but parsing PDFs, LinkedIn archives, or plain text can misread formatting or dates. You are solely responsible for proofreading and verifying every exported CV before sending it to any employer, recruiter, or third party."
+          ]
+        },
+        {
+          "id": "service-limits-and-acceptable-use",
+          "heading": "3. Fair use, rate limits, and acceptable use",
+          "paragraphs": [
+            "To keep regularcv.com free, fast, and abuse-resistant without requiring accounts, the hosted Worker enforces strict technical limits:"
+          ],
+          "bullets": [
+            "Draft payloads sent for server preview or download-link generation are capped at 256 KB, and saved server drafts expire automatically after 24 hours.",
+            "Watermarked layout previews are limited to 120 requests per minute per IP address.",
+            "Single-use download-link emails are limited to 3 requests per email address per hour and 10 requests per IP address per hour; each confirmed 30-minute download session permits up to 60 exports.",
+            "You must not enter another person's email address to trigger unwanted download-link messages, bypass Turnstile or rate limits, or send malicious payloads or automated scraping traffic."
+          ]
+        },
+        {
+          "id": "radio-strip",
+          "heading": "4. Optional Patefona colophon radio strip",
+          "paragraphs": [
+            "Where displayed in the colophon, the optional Patefona radio strip (preload=\"none\") connects to patefona.com (operated by Alex Chernysh) only when you press Play, for personal background listening."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. Provided as-is (no backup guarantee)",
+          "paragraphs": [
+            "regularcv.com is provided free of charge \"as is\" and \"as available\" without warranties of any kind. Server drafts are ephemeral (24-hour TTL) and browser storage can be cleared by your browser at any time — never rely on regularcv.com as your sole backup of a CV. To the maximum extent permitted by law, Alex Chernysh is not liable for hiring outcomes, lost drafts, formatting discrepancies, or indirect damages. Nothing here waives statutory rights that cannot be excluded by law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision of these terms is held unenforceable, the remaining provisions continue in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Changes and contact",
+          "paragraphs": [
+            "If these terms change, the effective and last-updated dates at the top move. Continued use after an update takes effect means you accept the revised terms.",
+            "Questions, abuse reports, or legal notices: hey@sipyourdrink.ltd."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "site": "glyphshift.app",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hello@glyphshift.app",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "ru",
+    "he"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Privacy · glyphshift.app",
+      "title": "Privacy Policy — GlyphShift",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "What glyphshift.app stores in Cloudflare KV for the double opt-in waitlist, one-click unsubscribe deletion, website vs macOS app boundary, and your GDPR and Israeli PPL rights.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Who we are and voluntary provision",
+          "paragraphs": [
+            "GlyphShift (glyphshift.app) is operated by Alex Chernysh, an individual in Haifa, Israel (data controller). For anything about your personal data, write to hello@glyphshift.app.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "This policy explains what we collect when you visit glyphshift.app or join the waitlist. There is no selling of personal data, no advertising profiles, and no data brokers. Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): providing your email address is entirely voluntary (not required by law); without it you can browse glyphshift.app freely, though we cannot notify you when GlyphShift launches."
+          ]
+        },
+        {
+          "id": "waitlist-processing",
+          "heading": "2. Waitlist (double opt-in and one-click deletion)",
+          "paragraphs": [
+            "When you submit the waitlist form (POST /api/subscribe), we process minimal fields under GDPR Article 6(1)(a) (your consent) and Israeli Privacy Protection Law Section 11:"
+          ],
+          "bullets": [
+            "What is stored (Cloudflare KV WAITLIST): your normalised email address together with {lang, confirmed, ts} — your chosen UI language (ru, en, or he), confirmation status (false until confirmed), and signup timestamp. A hidden honeypot field (website) drops automated bot submissions without storing data.",
+            "Confirmation & unsubscribe links (Resend): we send one confirmation email via Resend from GlyphShift <glyphshift@alexchernysh.com> containing an HMAC-SHA256 signed confirmation link (/api/confirm?e=...&t=...) and a one-click deletion link (/api/unsubscribe?e=...&t=...). Until you click confirm, your entry stays unconfirmed and we send nothing else (note that HMAC links are cryptographically signed per address without a clock expiry: unconfirmed KV records automatically expire and are deleted after 30 days, while clicking a valid confirmation link later registers a confirmed entry at the time of click). Clicking confirm or unsubscribe transmits the email and signature in the HTTPS request URL handled by Cloudflare Functions.",
+            "Retention & instant unsubscribe: confirmed waitlist entries are kept until launch plus 12 months, or until you click the one-click unsubscribe link in any email (which deletes your KV record immediately) or email hello@glyphshift.app.",
+            "Waitlist counter (GET /api/count): returns only the aggregate integer count of confirmed entries (cached briefly at the edge), never email addresses."
+          ]
+        },
+        {
+          "id": "visiting-site-and-storage",
+          "heading": "3. Visiting the site, browser storage, and colophon radio",
+          "paragraphs": [
+            "glyphshift.app sets zero cookies, uses zero advertising or analytics trackers, and serves all fonts from its own domain. Your UI language choice (ru, en, or he) is kept solely in your browser under localStorage['lang'] and stays on your device.",
+            "Cloudflare, Inc. serves the site and logs standard edge request data (IP address, browser headers, requested path, timestamp) under GDPR Article 6(1)(f) for security and service availability; we view only non-identifying aggregate traffic totals. Where the footer displays the optional Patefona radio strip (<audio preload=\"none\">), zero audio or status requests occur until you press Play, which streams audio directly from patefona.com (operated by Alex Chernysh on Netcup EU). Access to provider dashboards is restricted to the operator and protected by multi-factor authentication."
+          ]
+        },
+        {
+          "id": "website-vs-mac-app",
+          "heading": "4. Website vs future macOS app and children's privacy",
+          "paragraphs": [
+            "This Privacy Policy covers the glyphshift.app website and waitlist. As summarised on the landing page, the GlyphShift macOS application performs layout detection, CoreML inference, settings, and correction history locally on your Mac without sending typed text over the network; dedicated commercial app and billing privacy disclosures will be added before GlyphShift goes on sale.",
+            "GlyphShift is not directed at children under 16, and we do not knowingly collect their personal data."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "5. Where your data is processed",
+          "paragraphs": [
+            "We do not transfer personal data to anyone else except where required by law. Infrastructure processors are:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (EU / US): static hosting, Workers Functions, KV WAITLIST storage, and edge security logs — safeguarded under the EU-US Data Privacy Framework and Standard Contractual Clauses (SCCs).",
+            "Resend, Inc. (United States): transactional waitlist confirmation email delivery — safeguarded under Standard Contractual Clauses (Resend DPA)."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "6. Your rights and policy changes",
+          "paragraphs": [
+            "Under the GDPR (Articles 7(3), 15–22, and 21) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you can ask us to access, correct, delete, or export your data, restrict processing, or withdraw consent at any time — email hello@glyphshift.app and we will answer within 30 days. In the EU/EEA or UK you may lodge a complaint with your local data-protection supervisory authority; in Israel, with the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il).",
+            "We post any update here with new effective and last-updated dates. Material changes affecting confirmed waitlist members will be announced by email."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": "ltr",
+      "eyebrow": "Приватность · glyphshift.app",
+      "title": "Политика конфиденциальности — GlyphShift",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
+      "summary": "Что glyphshift.app хранит в Cloudflare KV для листа ожидания с двойным подтверждением, удаление в один клик, разница между сайтом и Mac-приложением и ваши права.",
+      "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Кто мы и добровольность предоставления данных",
+          "paragraphs": [
+            "Сайт GlyphShift (glyphshift.app) ведёт частное лицо Алекс Черныш (Alex Chernysh, Хайфа, Израиль) — контролёр персональных данных. По любым вопросам о ваших данных пишите на hello@glyphshift.app.",
+            "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+            "Эта политика объясняет, какие данные обрабатываются при посещении glyphshift.app и записи в лист ожидания. Мы не продаём данные, не строим рекламных профилей и не передаём списки брокерам. Уведомление по ст. 11 Закона Израиля о защите приватности 5741-1981 (Поправка 13): указание почты полностью добровольно (закон этого не требует); без него вы можете свободно просматривать сайт, но мы не сможем сообщить вам о запуске GlyphShift."
+          ]
+        },
+        {
+          "id": "waitlist-processing",
+          "heading": "2. Лист ожидания (double opt-in и удаление в один клик)",
+          "paragraphs": [
+            "При отправке формы листа ожидания (POST /api/subscribe) мы обрабатываем минимальные данные на основании вашего согласия (ст. 6(1)(a) GDPR и ст. 11 Закона Израиля о защите приватности):"
+          ],
+          "bullets": [
+            "Что хранится (Cloudflare KV WAITLIST): нормализованный email вместе со структурой {lang, confirmed, ts} — выбранный язык интерфейса (ru, en или he), флаг подтверждения (false до клика) и время записи. Скрытое поле website отсекает ботов без сохранения данных.",
+            "Ссылки подтверждения и отписки (Resend): через Resend с адреса GlyphShift <glyphshift@alexchernysh.com> отправляется одно письмо с HMAC-SHA256 подписанной ссылкой подтверждения (/api/confirm?e=...&t=...) и ссылкой мгновенного удаления (/api/unsubscribe?e=...&t=...). Пока ссылка не нажата, адрес остаётся неподтверждённым, и других писем не отправляется (подпись HMAC привязана к адресу без отдельного таймера в токене: неподтверждённые записи в KV автоматически удаляются через 30 дней, а переход по валидной ссылке подтверждения позже создаёт подтверждённую запись в момент клика). При клике по ссылке адрес и подпись передаются в URL HTTPS-запроса через Cloudflare Functions.",
+            "Срок хранения и отписка: подтверждённые записи хранятся до запуска плюс 12 месяцев либо до нажатия ссылки отписки в один клик (которая мгновенно удаляет запись из KV) или письма на hello@glyphshift.app.",
+            "Счётчик листа ожидания (GET /api/count): возвращает только общее целое число подтверждённых участников без адресов почты."
+          ]
+        },
+        {
+          "id": "visiting-site-and-storage",
+          "heading": "3. Посещение сайта, хранилище браузера и радио в подвале",
+          "paragraphs": [
+            "Сайт glyphshift.app не устанавливает cookie, не использует рекламные или аналитические трекеры и раздаёт шрифты со своего домена. Выбранный язык страницы (ru, en, he) хранится только в вашем браузере в localStorage['lang'] и не покидает устройство.",
+            "Cloudflare, Inc. обслуживает трафик сайта и обрабатывает стандартные сетевые данные (IP-адрес, заголовки браузера, путь и время запроса) по ст. 6(1)(f) GDPR для защиты и стабильной работы; нам доступна лишь сводная неидентифицирующая статистика. Опциональный радиоплеер Патефоны в подвале (<audio preload=\"none\">) не выполняет запросов до нажатия Play, после чего транслирует поток напрямую с patefona.com (оператор — Алекс Черныш, Netcup в ЕС). Доступ к панелям провайдеров ограничен оператором и защищён двухфакторной аутентификацией."
+          ]
+        },
+        {
+          "id": "website-vs-mac-app",
+          "heading": "4. Сайт и будущее приложение для macOS; защита детей",
+          "paragraphs": [
+            "Настоящая политика относится к сайту glyphshift.app и листу ожидания. Как указано на странице продукта, в самом приложении GlyphShift для macOS определение раскладки, работа модели CoreML, настройки и история исправлений выполняются локально на вашем Mac, а набираемый текст никогда не уходит в сеть; отдельные разделы об оплате и проверке лицензии появятся перед началом продаж.",
+            "Сервис не предназначен для детей младше 16 лет, и мы сознательно не собираем их данные."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "5. Где обрабатываются данные",
+          "paragraphs": [
+            "Мы не передаём персональные данные третьим лицам, кроме случаев, прямо предусмотренных законом. Провайдеры инфраструктуры:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (ЕС / США): хостинг сайта, серверные функции Workers Functions, хранилище KV WAITLIST и журналы защиты периметра (EU-US Data Privacy Framework и Стандартные договорные оговорки ЕС — SCCs).",
+            "Resend, Inc. (США): доставка транзакционного письма подтверждения (Стандартные договорные оговорки — SCCs, Resend DPA)."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "6. Ваши права и изменения политики",
+          "paragraphs": [
+            "По GDPR (ст. 7(3), 15–22 и 21) и Закону Израиля о защите приватности 5741-1981 (ст. 13–14 — זכות עיון, תיקון ומחיקה) вы вправе запросить доступ, исправление, удаление или выгрузку данных, ограничить обработку или отозвать согласие в любой момент — напишите на hello@glyphshift.app, и мы ответим в течение 30 дней. В ЕС/ЕЭЗ и Великобритании вы можете подать жалобу в местный надзорный орган по защите данных, а в Израиле — в Управление по защите приватности (הרשות להגנת הפרטיות, gov.il).",
+            "Все обновления публикуются на этой странице с новой датой редакции. О существенных изменениях для подтверждённых участников листа ожидания мы сообщим по электронной почте."
+          ]
+        }
+      ]
+    },
+    "he": {
+      "lang": "he",
+      "dir": "rtl",
+      "eyebrow": "פרטיות · glyphshift.app",
+      "title": "מדיניות פרטיות — GlyphShift",
+      "updatedLabel": "תאריך תחילה: 2026-12-02 · עודכן לאחרונה: 2026-11-30",
+      "summary": "איזה מידע נשמר ב-Cloudflare KV עבור רשימת ההמתנה של glyphshift.app, מחיקה בלחיצה אחת, ההפרדה מאפליקציית ה-Mac וזכויותיכם לפי ה-GDPR וחוק הגנת הפרטיות.",
+      "operatorDisclosure": "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. מי אנחנו ומסירת מידע מרצון",
+          "paragraphs": [
+            "האתר GlyphShift (glyphshift.app) מופעל על ידי אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל (בעל השליטה במאגר המידע). לכל שאלה בנוגע למידע שלכם ניתן לפנות אל hello@glyphshift.app.",
+            "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+            "מדיניות זו מסבירה איזה מידע נאסף בעת גלישה באתר או הרשמה לרשימת ההמתנה. אין מכירה של מידע אישי, אין פרופילי פרסום ואין סוחרי מידע. הודעה לפי סעיף 11 לחוק הגנת הפרטיות, התשמ\"א-1981 (כולל תיקון 13): מסירת כתובת האימייל היא מרצונכם החופשי בלבד (ואינה חובה לפי חוק); בלעדיה תוכלו לגלוש באתר בחופשיות, אך לא נוכל לעדכן אתכם עם השקת GlyphShift."
+          ]
+        },
+        {
+          "id": "waitlist-processing",
+          "heading": "2. רשימת ההמתנה (אימות כפול ומחיקה בלחיצה אחת)",
+          "paragraphs": [
+            "בעת שליחת טופס רשימת ההמתנה (POST /api/subscribe), אנו מעבדים נתונים מזעריים על בסיס הסכמתכם (סעיף 6(1)(a) ל-GDPR וסעיף 11 לחוק הגנת הפרטיות):"
+          ],
+          "bullets": [
+            "מה נשמר (Cloudflare KV WAITLIST): כתובת האימייל המנורמלת לצד הרשומה {lang, confirmed, ts} — שפת הממשק שנבחרה (ru, en או he), סטטוס האישור (false עד לאישור) וחותמת זמן ההרשמה. שדה מלכודת נסתר (website) מסנן בוטים ללא שמירת נתונים.",
+            "קישורי אישור והסרה (Resend): אנו שולחים הודעת אימות אחת דרך Resend מאת GlyphShift <glyphshift@alexchernysh.com> הכוללת קישור אישור חתום ב-HMAC-SHA256 (/api/confirm?e=...&t=...) וקישור הסרה בלחיצה אחת (/api/unsubscribe?e=...&t=...). עד ללחיצה על קישור האישור הכתובת נותרת כלא-מאושרת ולא נשלח אליה דבר נוסף (חתימת ה-HMAC מחושבת לכל כתובת ללא פקיעת שעון פנימית: רשומות לא-מאושרות ב-KV פוקעות ונמחקות אוטומטית לאחר 30 יום, ולחיצה מאוחרת על קישור אימות תקין יוצרת רשומה מאושרת במועד הלחיצה). לחיצה על קישור אישור או הסרה מעבירה את הכתובת והחתימה בכתובת ה-HTTPS המטופלת ב-Cloudflare Functions.",
+            "משך שמירה והסרה מיידית: כתובות מאושרות נשמרות עד ההשקה ועוד 12 חודשים, או עד ללחיצה על קישור ההסרה בכל מייל (המוחק את הרשומה מ-KV באופן מיידי) או פנייה אל hello@glyphshift.app.",
+            "מונה רשימת ההמתנה (GET /api/count): מחזיר אך ורק את המספר הכולל של הנרשמים המאושרים, ללא כתובות אימייל."
+          ]
+        },
+        {
+          "id": "visiting-site-and-storage",
+          "heading": "3. גלישה באתר, אחסון בדפדפן ורדיו בתחתית העמוד",
+          "paragraphs": [
+            "האתר glyphshift.app אינו מציב עוגיות (cookies), אינו מפעיל מעקבי פרסום או אנליטיקה ומגיש את כל הגופנים מהדומיין שלו. בחירת שפת הממשק (ru, en או he) נשמרת בדפדפן שלכם בלבד תחת localStorage['lang'] ואינה עוזבת את המכשיר.",
+            "Cloudflare, Inc. מגישה את האתר ומעבדת נתוני בקשה סטנדרטיים בשרתי הקצה (כתובת IP, כותרות דפדפן, נתיב מבוקש וזמן) לפי סעיף 6(1)(f) ל-GDPR לצורכי אבטחה ותפעול שוטף; אנו רואים נתונים מצרפיים בלתי-מזהים בלבד. נגן הרדיו האופציונלי של Patefona בתחתית העמוד (<audio preload=\"none\">) אינו שולח בקשות רשת לפני לחיצה על Play, ולאחריה מזרים שמע ישירות מ-patefona.com (בהפעלת אלכס צ'רניש, שרתי Netcup באיחוד האירופי). הגישה למערכות הספקים מוגבלת למפעיל ומוגנת באימות דו-שלבי."
+          ]
+        },
+        {
+          "id": "website-vs-mac-app",
+          "heading": "4. ההפרדה בין האתר לאפליקציית ה-macOS ופרטיות קטינים",
+          "paragraphs": [
+            "מדיניות זו חלה על האתר glyphshift.app ועל רשימת ההמתנה. כפי שמפורט בדף המוצר, אפליקציית GlyphShift ל-macOS מבצעת את זיהוי השפה (CoreML), ההגדרות והיסטוריית התיקונים מקומית על ה-Mac שלכם והטקסט המוקלד לעולם אינו נשלח לרשת; פרקים ייעודיים בנושא רכישה ואימות מנוי יתווספו לפני תחילת המכירה.",
+            "השירות אינו מיועד לקטינים מתחת לגיל 16 ואיננו אוספים ביודעין מידע אישי שלהם."
+          ]
+        },
+        {
+          "id": "processors-and-transfers",
+          "heading": "5. היכן מעובד המידע",
+          "paragraphs": [
+            "איננו מעבירים את המידע שלכם לגורם אחר, למעט מקום שהדין מחייב זאת. ספקי התשתית הם:"
+          ],
+          "bullets": [
+            "Cloudflare, Inc. (האיחוד האירופי / ארה\"ב): אירוח האתר, פונקציות שרת, אחסון KV WAITLIST ויומני אבטחה — בכפוף למסגרת ה-EU-US Data Privacy Framework ולסעיפים החוזיים הסטנדרטיים (SCCs).",
+            "Resend, Inc. (ארה\"ב): משלוח מייל האימות לרשימת ההמתנה — בכפוף לסעיפים החוזיים הסטנדרטיים (Resend DPA)."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "6. הזכויות שלכם ושינויים במדיניות",
+          "paragraphs": [
+            "לפי ה-GDPR (סעיפים 7(3), 15–22 ו-21) וחוק הגנת הפרטיות, התשמ\"א-1981 (סעיפים 13–14 — זכות עיון, תיקון ומחיקה), באפשרותכם לבקש לעיין במידע, לתקנו, למחקו, לייצאו, להגביל את עיבודו או למשוך הסכמה בכל עת — פנו אל hello@glyphshift.app ונשיב בתוך 30 יום. באיחוד האירופי/בריטניה ניתן לפנות לרשות הפיקוח המקומית, ובישראל — לרשות להגנת הפרטיות (gov.il).",
+            "כל שינוי במדיניות יפורסם כאן עם תאריך עדכון חדש. על שינויים מהותיים הנוגעים לנרשמים מאושרים ברשימת ההמתנה תישלח הודעה באימייל."
+          ]
+        }
+      ]
+    }
+  }
+}

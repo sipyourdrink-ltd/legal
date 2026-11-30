@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "site": "patefona.com",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "concerns@patefona.com",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "ru"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · patefona.com",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Terms for listening to Patefona radio and 1948 TV streams, YouTube embeds, AI synthesis disclosures, public-space streaming notes, and MCP tools.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope and operator",
+          "paragraphs": [
+            "These Terms of Use govern patefona.com, a non-commercial cultural literary radio and 1948 kinescope TV station operated by Alex Chernysh, an individual in Haifa, Israel, including its web player, direct MP3 and HLS streams (/radio.mp3, /radio-warm.mp3, /radio-world.mp3, /radio-world-warm.mp3, and tv.patefona.com), literary schedules, AI shelf curation (/api/mix), double opt-in email dispatches (/api/subscribe and /api/mix/subscribe), cross-site mini-players, and the stateless Model Context Protocol endpoint (mcp.patefona.com / POST /mcp).",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle)."
+          ]
+        },
+        {
+          "id": "media-and-copyright",
+          "heading": "2. Broadcast media, copyright, and AI synthesis disclosure",
+          "paragraphs": [
+            "YouTube embeds (TV & Shelf): Video programmes on the TV channel and literary Shelves play directly from YouTube via the official YouTube IFrame Player (www.youtube-nocookie.com / www.youtube.com/iframe_api) without video proxying, stream ripping, or placing WebGL/canvas overlays over the YouTube video frame. Rights to embedded videos remain with their respective copyright holders, and playback is subject to the YouTube Terms of Service (https://www.youtube.com/t/terms).",
+            "Archival radio, silent cinema & regional feeds: Patefona's own radio streams and silent-cinema HLS channel broadcast public-domain archival recordings (including restored 78 rpm shellac) and works under Creative Commons or equivalent free licences, individually credited on #credits (radio-credits.json). Regional world streams (/radio-world.mp3 and /radio-world-warm.mp3) limit selection to pre-1926 public-domain recordings and open-licensed tracks for jurisdictions such as the United States where 17 U.S.C. § 1401 grants federal protection to certain 1926–1972 sound recordings. Brief literary quotes appear strictly for bibliographic, critical, and educational context.",
+            "AI audio transparency: Station announcer voices and sound effects are AI-synthesised using ElevenLabs Voice/SFX, and short tango station IDs are AI-synthesised using Suno. Zero ElevenLabs Music tracks are broadcast on air.",
+            "Public spaces, cafés & bookshops: Streams carry no advertisements and no DRM, but because public-performance and collecting-society (PRO) rules vary by country, we make no blanket legal warranty for commercial public performance across jurisdictions. Venues should select the pre-1926/open-licensed feed (radio-world-warm.mp3) and verify any local PRO obligations where applicable."
+          ]
+        },
+        {
+          "id": "ai-mix-and-mcp",
+          "heading": "3. AI shelf curation (/api/mix) and MCP server",
+          "paragraphs": [
+            "Pressing \"Curate with AI\" sends your short thematic query (up to 200 characters, rate-limited to 5/minute and 30/day per IP) to /api/mix to match archival scenes; suggestions are AI-assisted and may be imperfect, and you must not enter personal or confidential data into search queries.",
+            "mcp.patefona.com (POST /mcp, rate-limited to 60 requests/minute per IP) and /SKILL.md provide read-only broadcast metadata and optional CLI/LAN playback command recipes (e.g., FFmpeg, ADB, Chromecast, Sonos). Any command executed by you or your AI agent on local devices runs entirely at your own discretion and responsibility."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. Acceptable use",
+          "paragraphs": [
+            "Listen, share links, and tune in freely for personal and cultural enjoyment. You must not scrape endpoints at abusive rates, circumvent IP rate limits, submit third parties' email addresses to /api/subscribe, inject adversarial prompts into /api/mix, strip Creative Commons attributions, or send malicious traffic."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. No warranty and limitation of liability",
+          "paragraphs": [
+            "Patefona is operated free of charge as a cultural project \"as is\" and \"as available\" without warranties of any kind. To the maximum extent permitted by law, Alex Chernysh is not liable for stream downtime, third-party YouTube availability, AI curation errors, jurisdictional public-performance claims, or local LAN/device configuration actions. Nothing here limits statutory rights that cannot be waived under applicable law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision is held unenforceable, the remaining provisions remain in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Changes and contact",
+          "paragraphs": [
+            "Updates to these terms advance the effective and last-updated dates at the top of this page. Continued use after an update takes effect constitutes acceptance.",
+            "Copyright, attribution, takedown, or legal enquiries: concerns@patefona.com · General listener notes: studio@patefona.com."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": "ltr",
+      "eyebrow": "Условия · patefona.com",
+      "title": "Условия использования",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
+      "summary": "Правила использования радио- и ТВ-эфира Патефоны, плеера YouTube, раскрытие ИИ-синтеза голоса и джинглов, примечание для кафе и работа с MCP.",
+      "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Область действия и оператор",
+          "paragraphs": [
+            "Настоящие Условия использования регулируют работу некоммерческой культурно-просветительской литературной радио- и ТВ-станции patefona.com, управляемой частным лицом Алексом Чернышом (Alex Chernysh, Хайфа, Израиль), включая веб-плеер, прямые потоки MP3 и HLS (/radio.mp3, /radio-warm.mp3, /radio-world.mp3, /radio-world-warm.mp3 и tv.patefona.com), расписания, ИИ-подбор книжных полок (/api/mix), подписку с двойным подтверждением (/api/subscribe и /api/mix/subscribe), встроенные мини-плееры на родственных сайтах и сервер Model Context Protocol (mcp.patefona.com / POST /mcp).",
+            "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub)."
+          ]
+        },
+        {
+          "id": "media-and-copyright",
+          "heading": "2. Медиаконтент, авторские права и раскрытие ИИ-синтеза",
+          "paragraphs": [
+            "Видео YouTube («ТВ» и «Полки»): видеопрограммы воспроизводятся напрямую через официальный встроенный плеер YouTube (www.youtube-nocookie.com / www.youtube.com/iframe_api) без проксирования, скачивания видеопотока или наложения модифицирующих WebGL/canvas-слоёв поверх кадра YouTube. Все права на видео принадлежат их правообладателям; просмотр регулируется Условиями использования YouTube (https://www.youtube.com/t/terms).",
+            "Архивное радио, немое кино и региональные потоки: собственные радиопотоки и HLS-канал немого кино транслируют записи в общественном достоянии (включая реставрации шеллачных пластинок 78 об/мин) и произведения под свободными лицензиями Creative Commons с индивидуальной атрибуцией в разделе #credits (radio-credits.json). Международные потоки (/radio-world.mp3 и /radio-world-warm.mp3) ограничены записями до 1926 года и треками под свободными лицензиями с учётом правил юрисдикций вроде США (17 U.S.C. § 1401 — федеральная охрана ряда звукозаписей 1926–1972 гг.). Краткие книжные цитаты приводятся исключительно в библиографических, критических и просветительских целях.",
+            "Прозрачность ИИ-аудио: голоса дикторов и звуковые эффекты эфира синтезированы с помощью ElevenLabs (Voice/SFX), а короткие танго-позывные станции — с помощью Suno. Музыкальная генерация ElevenLabs Music в эфире не используется.",
+            "Публичные пространства, кофейни и книжные лавки: потоки не содержат рекламы и DRM, однако правила публичного исполнения и сборов авторских обществ (PRO) различаются по странам, поэтому мы не даём универсальной юридической гарантии для коммерческих помещений во всех юрисдикциях. Заведениям рекомендуется использовать поток записей до 1926 года (radio-world-warm.mp3) и при необходимости сверяться с местными правилами PRO."
+          ]
+        },
+        {
+          "id": "ai-mix-and-mcp",
+          "heading": "3. ИИ-подбор полок (/api/mix) и MCP-сервер",
+          "paragraphs": [
+            "Кнопка «Подобрать по смыслу» отправляет короткий тематический запрос (до 200 символов; лимит 5/мин и 30/сутки на IP) в /api/mix для подбора литературных сцен; ответы формируются с участием языковой модели и могут содержать неточности — не вводите в строку поиска персональные или конфиденциальные данные.",
+            "Эндпоинт mcp.patefona.com (POST /mcp, лимит 60 запросов/мин на IP) и файл /SKILL.md предоставляют справочные данные эфира и примеры команд запуска на локальных устройствах (FFmpeg, ADB, Chromecast, Sonos). Любые команды на своих устройствах вы или ваш ИИ-агент выполняете по собственному усмотрению и под свою ответственность."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. Правила допустимого использования",
+          "paragraphs": [
+            "Слушать эфир, делиться ссылками и подключать прямые потоки для личного и культурного прослушивания можно свободно. Запрещены высокочастотный парсинг, обход лимитов API, ввод чужих email-адресов в форму подписки, prompt-инъекции в /api/mix, удаление атрибуции Creative Commons и отправка вредоносного трафика."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. Отказ от гарантий и ограничение ответственности",
+          "paragraphs": [
+            "Станция работает бесплатно по принципу «как есть» (as is) без каких-либо гарантий. В максимальной степени, допустимой законом, Алекс Черныш не несёт ответственности за перерывы вещания, доступность роликов на YouTube, неточности ИИ-подбора, требования местных обществ коллективного управления правами или настройку вашего локального оборудования. Ничто в настоящих условиях не ограничивает права, от которых нельзя отказаться по закону."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Применимое право и подсудность",
+          "paragraphs": [
+            "Настоящие условия регулируются правом Государства Израиль без учёта коллизионных норм. Споры подлежат рассмотрению исключительно в компетентных судах города Хайфа (Израиль), за исключением случаев, когда императивные нормы о защите прав потребителей или персональных данных страны вашего проживания предоставляют вам неотчуждаемое право обратиться в местный суд или опираться на обязательные местные гарантии. Недействительность отдельного положения не влияет на действительность остальных условий."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Изменения условий и связь",
+          "paragraphs": [
+            "При обновлении условий даты вступления в силу и редакции вверху страницы обновляются. Продолжение пользования сайтом означает согласие с обновлённой редакцией.",
+            "Вопросы авторских прав, атрибуции и юридические обращения: concerns@patefona.com · Письма в редакцию: studio@patefona.com."
+          ]
+        }
+      ]
+    }
+  }
+}

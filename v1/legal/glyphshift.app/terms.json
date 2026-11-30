@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "site": "glyphshift.app",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "updatedAt": "2026-11-30",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hello@glyphshift.app",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "ru",
+    "he"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · glyphshift.app",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
+      "summary": "Terms for the glyphshift.app pre-launch website and waitlist, RightLayout Apache-2.0 open-source attribution, acceptable use, and governing law.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope and operator",
+          "paragraphs": [
+            "These Terms of Use cover the glyphshift.app website, its interactive in-browser layout-correction demonstration, its optional colophon radio strip, and the GlyphShift pre-launch waitlist. The site is operated by Alex Chernysh, an individual in Haifa, Israel; these terms form an agreement directly between you and him.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle)."
+          ]
+        },
+        {
+          "id": "waitlist-and-product-status",
+          "heading": "2. Pre-launch waitlist and future software terms",
+          "paragraphs": [
+            "Joining the GlyphShift waitlist is a free, non-binding request to receive launch news, beta invitations, and occasional product updates by email. It is not a purchase, subscription contract, or binding reservation. No payments are collected on glyphshift.app during the pre-launch waitlist stage; subscription pricing, billing terms, and the desktop End-User Licence Agreement (EULA) will be published separately when GlyphShift opens for commercial installation."
+          ]
+        },
+        {
+          "id": "ip-and-open-source",
+          "heading": "3. Intellectual property and open-source foundation",
+          "paragraphs": [
+            "GlyphShift is a proprietary macOS application in development by Alex Chernysh, built on the open-source RightLayout project (https://github.com/chernistry/RightLayout, licensed under the Apache License, Version 2.0, which remains free and open-source under its own licence). The GlyphShift name and visual marks, website text, product screenshots, and the custom Sisyphus-in-ouroboros 404 artwork are copyright Alex Chernysh (all rights reserved)."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. Acceptable use",
+          "paragraphs": [
+            "You may browse, share, and quote brief excerpts from glyphshift.app with attribution and a link back. You must not:"
+          ],
+          "bullets": [
+            "Submit another person's email address to the waitlist form without their permission.",
+            "Flood the website or /api/* waitlist functions with automated requests, scrape at abusive rates, or send malicious traffic.",
+            "Use the GlyphShift name, visual marks, screenshots, or site copy as your own or imply endorsement."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. No warranty and limitation of liability",
+          "paragraphs": [
+            "glyphshift.app, its browser demo, and its optional colophon Patefona radio strip (preload=\"none\", streaming from patefona.com on Play) are provided \"as is\" without warranties of any kind, and feature descriptions on the pre-launch page do not constitute a binding commitment to any release date or specification. To the maximum extent permitted by law, Alex Chernysh is not liable for indirect or consequential damages arising from use of this website. Nothing here limits statutory rights that cannot be waived under applicable law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision is held unenforceable, the remaining provisions remain in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Changes and contact",
+          "paragraphs": [
+            "Updates to these terms move the effective and last-updated dates at the top of this page. Continued use of glyphshift.app after an update takes effect means you accept the revised terms.",
+            "Questions, rights enquiries, or waitlist removal requests: hello@glyphshift.app."
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": "ltr",
+      "eyebrow": "Условия · glyphshift.app",
+      "title": "Условия использования",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
+      "summary": "Условия использования предрелизного сайта и листа ожидания glyphshift.app, связь с открытым проектом RightLayout (Apache-2.0), ограничения и применимое право.",
+      "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Область действия и оператор",
+          "paragraphs": [
+            "Настоящие Условия использования регулируют сайт glyphshift.app, интерактивную браузерную демонстрацию переключения раскладки, опциональный радиоплеер в подвале и предрелизный лист ожидания GlyphShift. Сайт ведёт частное лицо Алекс Черныш (Alex Chernysh, Хайфа, Израиль); условия заключаются напрямую между вами и им.",
+            "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub)."
+          ]
+        },
+        {
+          "id": "waitlist-and-product-status",
+          "heading": "2. Лист ожидания и будущие условия приложения",
+          "paragraphs": [
+            "Запись в лист ожидания GlyphShift — бесплатная и ни к чему не обязывающая просьба прислать письмо о выходе приложения, приглашение в бета-тест и редкие новости продукта. Это не покупка, не договор подписки и не бронь. На предрелизном этапе платежи на glyphshift.app не принимаются; стоимость подписки, условия оплаты и лицензионное соглашение приложения (EULA) будут опубликованы отдельно при коммерческом запуске."
+          ]
+        },
+        {
+          "id": "ip-and-open-source",
+          "heading": "3. Интеллектуальная собственность и открытая основа",
+          "paragraphs": [
+            "GlyphShift — проприетарное приложение для macOS, разрабатываемое Алексом Чернышом на основе открытого проекта RightLayout (https://github.com/chernistry/RightLayout, лицензия Apache-2.0, который остаётся бесплатным и открытым по условиям своей лицензии). Название и знаки GlyphShift, тексты сайта, снимки экрана и иллюстрация 404 (Сизиф в уроборосе) охраняются авторским правом Алекса Черныша (все права защищены)."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. Правила пользования",
+          "paragraphs": [
+            "Вы можете свободно читать сайт, делиться ссылками и цитировать краткие фрагменты с указанием источника. Запрещается:"
+          ],
+          "bullets": [
+            "Вводить в форму листа ожидания чужие адреса электронной почты без согласия их владельцев.",
+            "Перегружать сайт и серверные функции /api/* автоматическими запросами или отправлять вредоносный трафик.",
+            "Выдавать название и знаки GlyphShift, снимки экрана или тексты сайта за свои либо заявлять о несуществующем партнёрстве."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. Отказ от гарантий и ограничение ответственности",
+          "paragraphs": [
+            "Сайт glyphshift.app, демонстрация в браузере и опциональный радиоплеер Патефоны в подвале (preload=\"none\", подключающийся к patefona.com по нажатию Play) предоставляются «как есть» без каких-либо гарантий; описание функций разрабатываемой версии не является обязательством по срокам выхода или составу функций. В пределах, допустимых законом, Алекс Черныш не несёт ответственности за косвенные убытки от использования сайта. Это не ограничивает права, от которых нельзя отказаться по закону."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. Применимое право и подсудность",
+          "paragraphs": [
+            "Настоящие условия регулируются правом Государства Израиль без учёта коллизионных норм. Споры подлежат рассмотрению исключительно в компетентных судах города Хайфа (Израиль), за исключением случаев, когда императивные нормы о защите прав потребителей или персональных данных страны вашего проживания предоставляют вам неотчуждаемое право обратиться в местный суд или опираться на обязательные местные гарантии. Недействительность отдельного положения не влияет на действительность остальных условий."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. Изменения и связь",
+          "paragraphs": [
+            "При изменении условий даты вверху страницы обновляются. Продолжение использования сайта после вступления изменений в силу означает согласие с новой редакцией.",
+            "Вопросы, обращения и удаление из листа ожидания: hello@glyphshift.app."
+          ]
+        }
+      ]
+    },
+    "he": {
+      "lang": "he",
+      "dir": "rtl",
+      "eyebrow": "תנאי שימוש · glyphshift.app",
+      "title": "תנאי שימוש",
+      "updatedLabel": "תאריך תחילה: 2026-12-02 · עודכן לאחרונה: 2026-11-30",
+      "summary": "תנאי השימוש באתר הטרום-השקה וברשימת ההמתנה של glyphshift.app, הזיקה לפרויקט הקוד הפתוח RightLayout (Apache-2.0), שימוש מותר ודין חל.",
+      "operatorDisclosure": "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. היקף ומפעיל האתר",
+          "paragraphs": [
+            "תנאי שימוש אלה חלים על האתר glyphshift.app, על ההדגמה האינטראקטיבית בדפדפן, על נגן הרדיו האופציונלי בתחתית העמוד ועל רשימת ההמתנה הטרום-השקתית של GlyphShift. האתר מופעל על ידי אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, והתנאים מהווים הסכם ישיר בינכם לבינו.",
+            "Sip Your Drink הוא שם סטודיו לא מאוגד של אלכס צ'רניש (Alex Chernysh), אדם פרטי בחיפה, ישראל, ואינו חברה רשומה או תאגיד בע\"מ (על אף הדומיין sipyourdrink.ltd ושם הארגון sipyourdrink-ltd ב-GitHub)."
+          ]
+        },
+        {
+          "id": "waitlist-and-product-status",
+          "heading": "2. רשימת ההמתנה ותנאי התוכנה העתידיים",
+          "paragraphs": [
+            "ההצטרפות לרשימת ההמתנה של GlyphShift היא בקשה חינמית ובלתי מחייבת לקבל עדכוני השקה, הזמנות לבטא ועדכוני מוצר במייל. אין מדובר ברכישה, בחוזה מנוי או בהזמנה מראש מחייבת. בשלב טרום-ההשקה לא נגבים תשלומים באתר glyphshift.app; מחירי המנוי, תנאי החיוב והסכם הרישיון למשתמש קצה (EULA) של אפליקציית ה-macOS יפורסמו בנפרד עם ההשקה המסחרית."
+          ]
+        },
+        {
+          "id": "ip-and-open-source",
+          "heading": "3. קניין רוחני ותשתית קוד פתוח",
+          "paragraphs": [
+            "GlyphShift היא תוכנה קניינית ל-macOS המפותחת על ידי אלכס צ'רניש על בסיס פרויקט הקוד הפתוח RightLayout (https://github.com/chernistry/RightLayout, ברישיון Apache-2.0, הממשיך להיות זמין בחינם ובקוד פתוח תחת רישיונו). השם והסימנים של GlyphShift, טקסט האתר, צילומי המסך ואיור ה-404 (סיזיפוס) שמורים בזכויות יוצרים לאלכס צ'רניש (כל הזכויות שמורות)."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "4. שימוש מותר ואסור",
+          "paragraphs": [
+            "מותר לקרוא, לקשר ולצטט קטעים קצרים מן האתר תוך ציון המקור וקישור חוזר. חל איסור:"
+          ],
+          "bullets": [
+            "להזין בטופס רשימת ההמתנה כתובות אימייל של אחרים ללא רשותם.",
+            "להציף את האתר או את פונקציות השרת (/api/*) בבקשות אוטומטיות או בתעבורה זדונית.",
+            "להציג את השם GlyphShift, הסימנים, צילומי המסך או תכני האתר כשלכם או להציג מצג שווא של חסות."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "5. העדר אחריות והגבלת חבות",
+          "paragraphs": [
+            "האתר glyphshift.app, ההדגמה בדפדפן ונגן הרדיו האופציונלי של Patefona בתחתית העמוד (preload=\"none\", המזרים שמע מ-patefona.com רק בלחיצה על Play) מסופקים כמות שהם (\"as is\") ללא אחריות מכל סוג, ותיאורי התכונות בדף הטרום-השקה אינם מהווים התחייבות למועד השקה או למפרט מסוים. במידה המרבית המותרת לפי דין, אלכס צ'רניש לא יישא באחריות לנזקים עקיפים או תוצאתיים מהשימוש באתר. אין באמור כדי לגרוע מזכויות קוגנטיות שאינן ניתנות להתניה לפי חוק."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "6. דין חל וסמכות שיפוט",
+          "paragraphs": [
+            "על תנאים אלה יחולו דיני מדינת ישראל בלבד, ללא תחולה לכללי ברירת הדין. סמכות השיפוט הבלעדית בכל מחלוקת הנובעת מתנאים אלה או מהשימוש באתר נתונה לבתי המשפט המוסמכים בחיפה, ישראל, אלא אם הוראות קוגנטיות של דיני הגנת הצרכן או הגנת הפרטיות במדינת מגוריכם מקנות לכם זכות שאינה ניתנת להתניה לפנות לערכאות המקומיות או להסתמך על הגנות חובה מקומיות. אם סעיף כלשהו ייקבע כבלתי אכיף, יתר הסעיפים יעמדו בתוקפם."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "7. שינויים ויצירת קשר",
+          "paragraphs": [
+            "כל שינוי בתנאים אלה יעדכן את תאריכי התחילה והעדכון בראש הדף. המשך שימוש באתר לאחר כניסת השינוי לתוקף מהווה הסכמה לנוסח המעודכן.",
+            "לשאלות, פניות משפטיות או הסרה מרשימת ההמתנה: hello@glyphshift.app."
+          ]
+        }
+      ]
+    }
+  }
+}
