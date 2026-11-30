@@ -1,0 +1,11 @@
+{
+  "name": "@sipyourdrink/legal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Published footer metadata, custom 404 copy/art, and (after legal review) published legal texts for Sip Your Drink sites.",
+  "scripts": {
+    "test": "node test/validate.mjs"
+  },
+  "license": "Apache-2.0"
+}
