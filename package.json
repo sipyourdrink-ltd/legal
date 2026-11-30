@@ -1,11 +1,11 @@
 {
   "name": "@sipyourdrink/legal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
-  "description": "Published footer metadata, custom 404 copy/art, and (after legal review) published legal texts for Sip Your Drink sites.",
+  "description": "Canonical footer metadata, custom 404 copy/art, and operator disclosure for sites operated by Alex Chernysh.",
   "scripts": {
     "test": "node test/validate.mjs"
   },
-  "license": "Apache-2.0"
+  "license": "UNLICENSED"
 }
