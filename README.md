@@ -2,10 +2,13 @@
 
 Published footer metadata, custom 404 copy/artwork, and (after legal review) published legal texts shared across Sip Your Drink sites:
 
-- `alexchernysh.com`
 - `sipyourdrink.ltd`
 - `bernstein.run`
 - `patefona.com`
+- `regularcv.com`
+- `getandantino.com`
+- `glyphshift.app`
+- `alexchernysh.com`
 
 ## Contents
 

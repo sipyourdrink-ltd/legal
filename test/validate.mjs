@@ -19,7 +19,17 @@ for (const locale of ['en', 'ru', 'he']) {
   assert.ok(notFound.locales[locale]?.home?.length > 0, `missing 404 home for ${locale}`);
 }
 
-for (const site of ['alexchernysh.com', 'sipyourdrink.ltd', 'bernstein.run', 'patefona.com']) {
+const EXPECTED_SITES = [
+  'sipyourdrink.ltd',
+  'bernstein.run',
+  'patefona.com',
+  'regularcv.com',
+  'getandantino.com',
+  'glyphshift.app',
+  'alexchernysh.com',
+];
+
+for (const site of EXPECTED_SITES) {
   assert.ok(Array.isArray(footer.links.bySite[site]) && footer.links.bySite[site].length >= 3, `missing links for ${site}`);
 }
 
@@ -27,4 +37,4 @@ for (const key of ['serpent', 'head', 'boulder', 'facets', 'figure']) {
   assert.ok(typeof notFound.art[key] === 'string' && notFound.art[key].startsWith('M '), `invalid SVG path ${key}`);
 }
 
-console.log('sipyourdrink-ltd/legal validation passed.');
+console.log(`sipyourdrink-ltd/legal validation passed (${EXPECTED_SITES.length} sites).`);

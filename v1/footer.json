@@ -26,11 +26,6 @@
       { "key": "notFound", "label": "404", "href": "/404" }
     ],
     "bySite": {
-      "alexchernysh.com": [
-        { "key": "terms", "label": "Terms", "href": "/terms" },
-        { "key": "privacy", "label": "Privacy", "href": "/privacy" },
-        { "key": "notFound", "label": "404", "href": "/404" }
-      ],
       "sipyourdrink.ltd": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
@@ -43,6 +38,26 @@
       ],
       "patefona.com": [
         { "key": "about", "label": "About", "href": "/about" },
+        { "key": "terms", "label": "Terms", "href": "/terms" },
+        { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "notFound", "label": "404", "href": "/404" }
+      ],
+      "regularcv.com": [
+        { "key": "terms", "label": "Terms", "href": "/terms" },
+        { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "notFound", "label": "404", "href": "/404" }
+      ],
+      "getandantino.com": [
+        { "key": "terms", "label": "Terms", "href": "/terms" },
+        { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "notFound", "label": "404", "href": "/404" }
+      ],
+      "glyphshift.app": [
+        { "key": "terms", "label": "Terms", "href": "/terms" },
+        { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "notFound", "label": "404", "href": "/404" }
+      ],
+      "alexchernysh.com": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
         { "key": "notFound", "label": "404", "href": "/404" }
