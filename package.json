@@ -1,6 +1,6 @@
 {
   "name": "@sipyourdrink/legal",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "description": "Canonical footer metadata, custom 404 copy/artwork, operator disclosure, and v1 Terms and Privacy texts for sites operated by Alex Chernysh.",

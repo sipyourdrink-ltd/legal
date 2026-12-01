@@ -86,7 +86,7 @@ for (const [site, spec] of Object.entries(SITE_MATRIX)) {
     assert.equal(doc.schemaVersion, 1, `${rel}: invalid schemaVersion`);
     assert.equal(doc.site, site, `${rel}: site mismatch`);
     assert.equal(doc.docType, docType, `${rel}: docType mismatch`);
-    assert.equal(doc.version, '1.0.0', `${rel}: invalid version`);
+    assert.match(doc.version, /^1\.\d+\.\d+$/, `${rel}: invalid version`);
     assert.match(doc.effectiveDate, /^\d{4}-\d{2}-\d{2}$/, `${rel}: invalid effectiveDate`);
     assert.match(doc.updatedAt, /^\d{4}-\d{2}-\d{2}$/, `${rel}: invalid updatedAt`);
 

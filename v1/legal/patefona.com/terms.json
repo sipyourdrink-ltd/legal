@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "site": "patefona.com",
   "docType": "terms",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "effectiveDate": "2026-12-02",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "operator": {
     "name": "Alex Chernysh",
     "studioName": "Sip Your Drink",
@@ -27,15 +27,15 @@
       "dir": "ltr",
       "eyebrow": "Terms · patefona.com",
       "title": "Terms of Use",
-      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-11-30",
-      "summary": "Terms for listening to Patefona radio and 1948 TV streams, YouTube embeds, AI synthesis disclosures, public-space streaming notes, and MCP tools.",
+      "updatedLabel": "Effective date: 2026-12-02 · Last updated: 2026-12-01",
+      "summary": "Terms for listening to Patefona radio and 1948 TV streams, YouTube embeds, AI synthesis disclosures, listener broadcast reports, public-space streaming notes, and MCP tools.",
       "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
       "sections": [
         {
           "id": "scope",
           "heading": "1. Scope and operator",
           "paragraphs": [
-            "These Terms of Use govern patefona.com, a non-commercial cultural literary radio and 1948 kinescope TV station operated by Alex Chernysh, an individual in Haifa, Israel, including its web player, direct MP3 and HLS streams (/radio.mp3, /radio-warm.mp3, /radio-world.mp3, /radio-world-warm.mp3, and tv.patefona.com), literary schedules, AI shelf curation (/api/mix), double opt-in email dispatches (/api/subscribe and /api/mix/subscribe), cross-site mini-players, and the stateless Model Context Protocol endpoint (mcp.patefona.com / POST /mcp).",
+            "These Terms of Use govern patefona.com, a non-commercial cultural literary radio and 1948 kinescope TV station operated by Alex Chernysh, an individual in Haifa, Israel, including its web player, direct MP3 and HLS streams (/radio.mp3, /radio-warm.mp3, /radio-world.mp3, /radio-world-warm.mp3, /radio-kids.mp3, /radio-kids-warm.mp3, and tv.patefona.com), literary schedules, AI shelf curation (/api/mix), double opt-in email dispatches (/api/subscribe and /api/mix/subscribe), listener broadcast-issue reports (/api/report and /api/mix/report), cross-site mini-players, and the stateless Model Context Protocol endpoint (mcp.patefona.com / POST /mcp).",
             "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle)."
           ]
         },
@@ -61,7 +61,7 @@
           "id": "acceptable-use",
           "heading": "4. Acceptable use",
           "paragraphs": [
-            "Listen, share links, and tune in freely for personal and cultural enjoyment. You must not scrape endpoints at abusive rates, circumvent IP rate limits, submit third parties' email addresses to /api/subscribe, inject adversarial prompts into /api/mix, strip Creative Commons attributions, or send malicious traffic."
+            "Listen, share links, and tune in freely for personal and cultural enjoyment. You must not scrape endpoints at abusive rates, circumvent IP rate limits, submit third parties' email addresses or personal data to /api/subscribe or /api/report, inject adversarial prompts into /api/mix, strip Creative Commons attributions, or send malicious traffic."
           ]
         },
         {
@@ -93,15 +93,15 @@
       "dir": "ltr",
       "eyebrow": "Условия · patefona.com",
       "title": "Условия использования",
-      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-11-30",
-      "summary": "Правила использования радио- и ТВ-эфира Патефоны, плеера YouTube, раскрытие ИИ-синтеза голоса и джинглов, примечание для кафе и работа с MCP.",
+      "updatedLabel": "Дата вступления в силу: 2026-12-02 · Обновлено: 2026-12-01",
+      "summary": "Правила использования радио- и ТВ-эфира Патефоны, плеера YouTube, раскрытие ИИ-синтеза голоса и джинглов, сигналы слушателей об эфире, примечание для кафе и работа с MCP.",
       "operatorDisclosure": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
       "sections": [
         {
           "id": "scope",
           "heading": "1. Область действия и оператор",
           "paragraphs": [
-            "Настоящие Условия использования регулируют работу некоммерческой культурно-просветительской литературной радио- и ТВ-станции patefona.com, управляемой частным лицом Алексом Чернышом (Alex Chernysh, Хайфа, Израиль), включая веб-плеер, прямые потоки MP3 и HLS (/radio.mp3, /radio-warm.mp3, /radio-world.mp3, /radio-world-warm.mp3 и tv.patefona.com), расписания, ИИ-подбор книжных полок (/api/mix), подписку с двойным подтверждением (/api/subscribe и /api/mix/subscribe), встроенные мини-плееры на родственных сайтах и сервер Model Context Protocol (mcp.patefona.com / POST /mcp).",
+            "Настоящие Условия использования регулируют работу некоммерческой культурно-просветительской литературной радио- и ТВ-станции patefona.com, управляемой частным лицом Алексом Чернышом (Alex Chernysh, Хайфа, Израиль), включая веб-плеер, прямые потоки MP3 и HLS (/radio.mp3, /radio-warm.mp3, /radio-world.mp3, /radio-world-warm.mp3, /radio-kids.mp3, /radio-kids-warm.mp3 и tv.patefona.com), расписания, ИИ-подбор книжных полок (/api/mix), подписку с двойным подтверждением (/api/subscribe и /api/mix/subscribe), сигналы слушателей о работе эфира (/api/report и /api/mix/report), встроенные мини-плееры на родственных сайтах и сервер Model Context Protocol (mcp.patefona.com / POST /mcp).",
             "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub)."
           ]
         },
@@ -127,7 +127,7 @@
           "id": "acceptable-use",
           "heading": "4. Правила допустимого использования",
           "paragraphs": [
-            "Слушать эфир, делиться ссылками и подключать прямые потоки для личного и культурного прослушивания можно свободно. Запрещены высокочастотный парсинг, обход лимитов API, ввод чужих email-адресов в форму подписки, prompt-инъекции в /api/mix, удаление атрибуции Creative Commons и отправка вредоносного трафика."
+            "Слушать эфир, делиться ссылками и подключать прямые потоки для личного и культурного прослушивания можно свободно. Запрещены высокочастотный парсинг, обход лимитов API, ввод чужих email-адресов или персональных данных третьих лиц в формы /api/subscribe и /api/report, prompt-инъекции в /api/mix, удаление атрибуции Creative Commons и отправка вредоносного трафика."
           ]
         },
         {
