@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "site": "sipyourdrink.ltd",
   "docType": "terms",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "effectiveDate": "2026-12-02",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "operator": {
     "name": "Alex Chernysh",
     "studioName": "Sip Your Drink",
@@ -62,7 +62,7 @@
           "id": "radio-strip",
           "heading": "4. Optional Patefona radio strip",
           "paragraphs": [
-            "The footer includes an optional inline audio strip for Patefona (patefona.com), a non-commercial cultural radio station also operated by Alex Chernysh. Audio is configured with preload=\"none\" and streams only when you press Play. Broadcasts feature public-domain and Creative Commons archival recordings alongside clearly disclosed AI-synthesised announcer voices/sound effects (ElevenLabs) and short tango station IDs (Suno); zero ElevenLabs Music tracks are aired. Full broadcast credits and public-space notes are published on patefona.com."
+            "The footer includes an optional inline audio strip for Patefona (patefona.com), a non-commercial cultural radio station also operated by Alex Chernysh. Audio is configured with preload=\"none\" and streams only when you press Play. Broadcasts feature public-domain and Creative Commons archival recordings alongside clearly disclosed AI-synthesised announcer voices/sound effects (ElevenLabs) and musical station IDs and programme intros (Suno); zero ElevenLabs Music tracks are aired. Full broadcast credits and public-space notes are published on patefona.com."
           ]
         },
         {
