@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "site": "patefona.com",
   "docType": "terms",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "effectiveDate": "2026-12-02",
   "updatedAt": "2026-12-03",
   "operator": {
@@ -45,7 +45,7 @@
           "paragraphs": [
             "YouTube embeds (TV & Shelf): Video programmes on the TV channel and literary Shelves play directly from YouTube via the official YouTube IFrame Player (www.youtube-nocookie.com / www.youtube.com/iframe_api) without video proxying, stream ripping, or placing WebGL/canvas overlays over the YouTube video frame. Rights to embedded videos remain with their respective copyright holders, and playback is subject to the YouTube Terms of Service (https://www.youtube.com/t/terms).",
             "Archival radio, silent cinema & regional feeds: On Patefona's own radio streams and silent-cinema HLS channel, each work's writers are checked against the applicable copyright term, and open-licensed sources and individual attributions are published on #credits (radio-credits.json); please report any copyright or attribution error to concerns@patefona.com. Regional world streams (/radio-world.mp3 and /radio-world-warm.mp3) select pre-1926 archival recordings and open-licensed works for jurisdictions such as the United States where 17 U.S.C. § 1401 grants federal protection to certain 1926–1972 sound recordings. Brief literary quotes appear strictly for bibliographic, critical, and educational context.",
-            "AI synthesis transparency: Station announcer voices and sound effects are AI-synthesised using ElevenLabs Voice/SFX, short tango station IDs are AI-synthesised using Suno, and the short TV 1948 station bumpers use AI-generated picture, voice, and sound effects (labelled as such). Zero ElevenLabs Music tracks are broadcast on air.",
+            "AI synthesis transparency: Station announcer voices and sound effects are AI-synthesised using ElevenLabs Voice/SFX, musical station IDs and programme intros are AI-synthesised using Suno, and the short TV 1948 station bumpers use AI-generated picture, voice, and sound effects (labelled as such). Zero ElevenLabs Music tracks are broadcast on air.",
             "Public spaces, cafés & bookshops: Streams carry no advertisements and no DRM, but because public-performance and collecting-society (PRO) rules vary by country, we make no blanket legal warranty for commercial public performance across jurisdictions. Venues should select the pre-1926/open-licensed feed (radio-world-warm.mp3) and verify any local PRO obligations where applicable."
           ]
         },
@@ -111,7 +111,7 @@
           "paragraphs": [
             "Видео YouTube («ТВ» и «Полки»): видеопрограммы воспроизводятся напрямую через официальный встроенный плеер YouTube (www.youtube-nocookie.com / www.youtube.com/iframe_api) без проксирования, скачивания видеопотока или наложения модифицирующих WebGL/canvas-слоёв поверх кадра YouTube. Все права на видео принадлежат их правообладателям; просмотр регулируется Условиями использования YouTube (https://www.youtube.com/t/terms).",
             "Архивное радио, немое кино и региональные потоки: в собственных радиопотоках и на HLS-канале немого кино авторы каждого произведения проверяются по применимому сроку охраны, а источники и индивидуальная атрибуция открытых лицензий публикуются в разделе #credits (radio-credits.json); о любой неточности атрибуции или прав сообщите на concerns@patefona.com. Международные потоки (/radio-world.mp3 и /radio-world-warm.mp3) отбирают архивные записи до 1926 года и произведения под свободными лицензиями с учётом правил юрисдикций вроде США (17 U.S.C. § 1401 — федеральная охрана ряда звукозаписей 1926–1972 гг.). Краткие книжные цитаты приводятся исключительно в библиографических, критических и просветительских целях.",
-            "Прозрачность ИИ-синтеза: голоса дикторов и звуковые эффекты эфира синтезированы с помощью ElevenLabs (Voice/SFX), короткие танго-позывные станции — с помощью Suno, а короткие эфирные заставки «ТВ 1948» используют сгенерированные ИИ видео, голос и звуковые эффекты (помечены как таковые). Музыкальная генерация ElevenLabs Music в эфире не используется.",
+            "Прозрачность ИИ-синтеза: голоса дикторов и звуковые эффекты эфира синтезированы с помощью ElevenLabs (Voice/SFX), музыкальные позывные станции и вступления к программам — с помощью Suno, а короткие эфирные заставки «ТВ 1948» используют сгенерированные ИИ видео, голос и звуковые эффекты (помечены как таковые). Музыкальная генерация ElevenLabs Music в эфире не используется.",
             "Публичные пространства, кофейни и книжные лавки: потоки не содержат рекламы и DRM, однако правила публичного исполнения и сборов авторских обществ (PRO) различаются по странам, поэтому мы не даём универсальной юридической гарантии для коммерческих помещений во всех юрисдикциях. Заведениям рекомендуется использовать поток записей до 1926 года (radio-world-warm.mp3) и при необходимости сверяться с местными правилами PRO."
           ]
         },
