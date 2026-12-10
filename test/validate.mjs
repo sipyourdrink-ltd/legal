@@ -30,6 +30,7 @@ const SITE_MATRIX = {
   'bernstein.run': { locales: ['en'], email: 'forte@bernstein.run' },
   'patefona.com': { locales: ['en', 'ru'], email: 'concerns@patefona.com' },
   'regularcv.com': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
+  'hireex.ai': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
   'getandantino.com': { locales: ['en', 'ru', 'he'], email: 'alex@alexchernysh.com' },
   'glyphshift.app': { locales: ['en', 'ru', 'he'], email: 'hello@glyphshift.app' },
   'alexchernysh.com': { locales: ['en', 'ru', 'he'], email: 'alex@alexchernysh.com' },

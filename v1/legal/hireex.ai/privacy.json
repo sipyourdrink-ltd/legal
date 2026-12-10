@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "site": "hireex.ai",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Privacy · hireex.ai",
+      "title": "Privacy — in plain words",
+      "updatedLabel": "Effective date: 2026-12-10 · Last updated: 2026-12-10",
+      "summary": "hireex.ai counts visits without cookies and without storing IP addresses. The Hireex software sends the operator nothing. How to opt out, and your rights.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "controller",
+          "heading": "1. Who operates hireex.ai and voluntary provision",
+          "paragraphs": [
+            "hireex.ai is a static informational website operated by Alex Chernysh, an individual in Haifa, Israel (data controller). Privacy and data-rights contact: hey@sipyourdrink.ltd.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "hireex.ai has no accounts, no forms, no cookies and no email collection. Fonts are served from the site itself. We do count visits: section 3 says exactly what is recorded.",
+            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): you have no statutory obligation to provide any personal data. Visiting the site needs none from you."
+          ]
+        },
+        {
+          "id": "website-and-software",
+          "heading": "2. The website and the Hireex software are separate",
+          "paragraphs": [
+            "This policy covers the hireex.ai website only. The Hireex software is installed and run by you, on your own computer or server. The operator receives nothing from those installations: no telemetry, no analytics, no crash reports, and no update or licence checks.",
+            "Installing does contact GitHub (the installer script) and GitHub Container Registry, ghcr.io (the image), under their own policies. Job sources, AI providers and email are contacted only after you configure them, under those providers' terms.",
+            "What the software does with data on your machine is described in its own notice: https://github.com/sipyourdrink-ltd/hireex/blob/main/docs/legal/privacy.md."
+          ]
+        },
+        {
+          "id": "visit-statistics",
+          "heading": "3. Visit statistics",
+          "paragraphs": [
+            "Yes, we count visits. The tool is Umami 3.1.0, a self-hosted instance at analytics.alexchernysh.com, run by Alex Chernysh on a server from Netcup GmbH in the EU. For each page view it records:"
+          ],
+          "bullets": [
+            "the page path (query strings and #fragments are not recorded);",
+            "the referring page;",
+            "browser, operating system, device type and screen size;",
+            "browser language;",
+            "country, region and city, derived from your IP address (from Cloudflare request headers, otherwise from a bundled GeoLite2 database)."
+          ]
+        },
+        {
+          "id": "what-is-not-stored",
+          "heading": "4. Cookies, IP address, retention and access",
+          "paragraphs": [
+            "No cookies are used, and the statistics script stores nothing in your browser. It also counts clicks on links that lead to other websites, and records the destination address.",
+            "Your IP address is not stored. It is used in memory to derive the location and a session identifier. That identifier is a hash of the website ID, your IP address, your user agent and a secret salt that changes every month. Visits within one month can be grouped, but not tied to a person or followed across months or sites.",
+            "Statistics are kept for 24 months and then deleted automatically. Only Alex Chernysh has access. Database backups are kept with Cloudflare R2."
+          ]
+        },
+        {
+          "id": "purpose-and-opt-out",
+          "heading": "5. Why we count, and how to stop it",
+          "paragraphs": [
+            "Purpose and legal basis: to understand which pages and instructions are used and to keep the site working (GDPR Art. 6(1)(f), legitimate interest). The statistics are not used for advertising or profiling, are not sold and are not shared.",
+            "The script is not loaded at all when your browser sends Do Not Track or Global Privacy Control. The Privacy page of the site also has a button that stops counting in that browser. It saves a single flag, umami.disabled, in the browser's local storage, and the same button can undo it. Content blockers work too. The site works the same without the script."
+          ]
+        },
+        {
+          "id": "hosting-and-links",
+          "heading": "6. Cloudflare hosting and links to other sites",
+          "paragraphs": [
+            "Cloudflare, Inc. hosts the site. It processes your IP address and HTTP request headers to deliver the site and fend off attacks, and keeps aggregate traffic metrics under its own policy. The site's Content-Security-Policy allows scripts only from hireex.ai and analytics.alexchernysh.com.",
+            "The site links to GitHub, regularcv.com, getandantino.com and patefona.com. Those services have their own policies. Nothing is sent to them unless you click a link."
+          ]
+        },
+        {
+          "id": "transfers",
+          "heading": "7. International transfers",
+          "paragraphs": [
+            "Visit statistics are processed on a Netcup server in the EU. Transfers to Cloudflare, Inc. (EU/US) are safeguarded under the EU-US Data Privacy Framework and European Commission Standard Contractual Clauses (SCCs)."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "heading": "8. Your privacy rights and policy updates",
+          "paragraphs": [
+            "Under the GDPR (Articles 15–22) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you may request access to, correction of, deletion of, restriction of, or a copy of personal data held about you by emailing hey@sipyourdrink.ltd. We respond within 30 days. Because the statistics do not store IP addresses and the session identifier cannot be linked back to you, we may be unable to find data about one visit.",
+            "You also have the right to lodge a complaint with your local EU/EEA or UK data-protection supervisory authority, or in Israel with the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il). Changes to this policy update the dates at the top of this page."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -6,6 +6,7 @@ Canonical build-time footer metadata, custom 404 copy/artwork, and `v1` Terms of
 - `bernstein.run` (`en`) — Bernstein open-source project & docs site
 - `patefona.com` (`en`, `ru`) — Patefona non-commercial literary radio & 1948 TV station
 - `regularcv.com` (`en`) — regularcv open-source CV layout builder
+- `hireex.ai` (`en`) — Hireex job-seeker software information site
 - `getandantino.com` (`en`, `ru`, `he`) — Andantino waitlist & macOS test build site
 - `glyphshift.app` (`en`, `ru`, `he`) — GlyphShift macOS waitlist site *(commercial app pre-launch)*
 - `alexchernysh.com` (`en`, `ru`, `he`) — Personal portfolio, writing & CV site
@@ -42,7 +43,7 @@ Each site commits a local hermetic fallback snapshot so offline or isolated Dock
 npm test
 ```
 
-`test/validate.mjs` enforces schema integrity across `v1/footer.json`, `v1/not-found.json`, and all 14 `v1/legal/<site>/{terms,privacy}.json` documents, checks locale parity and RTL/LTR directionality, verifies unincorporated studio disclosures, and rejects placeholder tokens or restricted professional titles.
+`test/validate.mjs` enforces schema integrity across `v1/footer.json`, `v1/not-found.json`, and all 16 `v1/legal/<site>/{terms,privacy}.json` documents, checks locale parity and RTL/LTR directionality, verifies unincorporated studio disclosures, and rejects placeholder tokens or restricted professional titles.
 
 ## Copyright & Scope Notice
 

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "site": "hireex.ai",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Terms · hireex.ai",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective date: 2026-12-10 · Last updated: 2026-12-10",
+      "summary": "Plain-English terms for the hireex.ai website: what it is, that its instructions come as-is, and that the Hireex software has its own licence.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "scope",
+          "heading": "1. Scope and operator",
+          "paragraphs": [
+            "These Terms of Use govern the hireex.ai website only. hireex.ai is a static, informational website operated by Alex Chernysh, an individual in Haifa, Israel. It has no accounts and no forms.",
+            "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+            "These Terms do not cover the Hireex software. Hireex is source-available software, free of charge for job seekers. It is licensed separately under the Hireex Job Seeker License 1.0 (https://hireex.ai/license/1.0, and the LICENSE file at github.com/sipyourdrink-ltd/hireex). The licensor is Alex Chernysh personally. If these Terms and that licence differ on the software, the licence applies to the software."
+          ]
+        },
+        {
+          "id": "the-site-and-its-instructions",
+          "heading": "2. The site and its instructions",
+          "paragraphs": [
+            "The site is informational and free to read. It describes Hireex and explains how to install and set it up.",
+            "The instructions, the setup prompt and the installer command shown on the site are provided as-is. Read them before you run anything on your computer. You decide whether to run them, and you are responsible for what they do on your machine.",
+            "Hireex runs on your own computer or server, not on hireex.ai. How it handles your data is described in its own notice, linked from our Privacy page."
+          ]
+        },
+        {
+          "id": "acceptable-use",
+          "heading": "3. Acceptable use",
+          "paragraphs": [
+            "You may read the site and link to it. Please do not:"
+          ],
+          "bullets": [
+            "attack, overload or probe the site or its hosting for weaknesses;",
+            "scrape the site in a way that harms it or slows it for others;",
+            "present yourself as the operator of hireex.ai, or claim an affiliation with Hireex or Alex Chernysh that you do not have."
+          ]
+        },
+        {
+          "id": "name-and-marks",
+          "heading": "4. The Hireex name and marks",
+          "paragraphs": [
+            "The Hireex name and marks may be used only as described in https://github.com/sipyourdrink-ltd/hireex/blob/main/TRADEMARKS.md. These Terms give you no other right to use them."
+          ]
+        },
+        {
+          "id": "external-links",
+          "heading": "5. Links to other sites",
+          "paragraphs": [
+            "The site links to other websites, such as GitHub, regularcv.com, getandantino.com and patefona.com. Those are separate services with their own terms and policies. Installing Hireex also contacts GitHub (the installer script) and GitHub Container Registry (the image). We do not control those services and are not responsible for them."
+          ]
+        },
+        {
+          "id": "no-warranty",
+          "heading": "6. Provided as-is",
+          "paragraphs": [
+            "hireex.ai and its content are provided free of charge, \"as is\" and \"as available\", without warranties of any kind. To the maximum extent permitted by law, Alex Chernysh is not liable for hiring outcomes, lost data, or indirect damages arising from use of the site or from running its instructions. Nothing here waives statutory rights that cannot be excluded by law."
+          ]
+        },
+        {
+          "id": "governing-law",
+          "heading": "7. Governing law and jurisdiction",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel, without regard to conflict-of-laws principles. Any dispute arising out of or relating to these terms or the site shall be brought exclusively before the competent courts in Haifa, Israel, except to the extent mandatory consumer-protection or data-protection laws in your country of residence grant you an unwaivable right to bring proceedings in your local courts or rely on mandatory local protections. If any provision of these terms is held unenforceable, the remaining provisions continue in full force."
+          ]
+        },
+        {
+          "id": "changes-and-contact",
+          "heading": "8. Changes and contact",
+          "paragraphs": [
+            "If these terms change, the effective and last-updated dates at the top move. Continued use after an update takes effect means you accept the revised terms.",
+            "Questions, abuse reports, or legal notices: hey@sipyourdrink.ltd."
+          ]
+        }
+      ]
+    }
+  }
+}
