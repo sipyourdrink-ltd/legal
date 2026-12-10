@@ -52,6 +52,11 @@
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
+      "hireex.ai": [
+        { "key": "terms", "label": "Terms", "href": "/terms" },
+        { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "notFound", "label": "404", "href": "/404" }
+      ],
       "getandantino.com": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
