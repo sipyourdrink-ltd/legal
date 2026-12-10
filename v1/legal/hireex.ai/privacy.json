@@ -85,7 +85,6 @@
           "heading": "6. Cloudflare hosting and links to other sites",
           "paragraphs": [
             "Cloudflare, Inc. hosts the site. It processes your IP address and HTTP request headers to deliver the site and fend off attacks, and keeps aggregate traffic metrics under its own policy. The site's Content-Security-Policy allows scripts only from hireex.ai and analytics.alexchernysh.com.",
-            "Cloudflare also adds a script to every page, /.webmcp/bridge.js. In browsers that support the experimental WebMCP interface, it offers AI assistants built into the browser tools that read the content credentials (C2PA) of images on the page. In other browsers it does nothing. It stores nothing in your browser, and the site's Content-Security-Policy blocks the requests it would make.",
             "The site links to GitHub, regularcv.com, getandantino.com and patefona.com. Those services have their own policies. Nothing is sent to them unless you click a link."
           ]
         },
