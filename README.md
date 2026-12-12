@@ -20,7 +20,7 @@ Canonical build-time footer metadata, custom 404 copy/artwork, and `v1` Terms of
 
 ## Contents
 
-- `v1/footer.json` — quiet one-person credit line (`en`, `ru`, `he`), unincorporated `operatorDisclosure` (`en`, `ru`, `he`), and per-site legal/status link lists (`Terms`, `Privacy`, `404`).
+- `v1/footer.json` — quiet one-person credit line (`en`, `ru`, `he`), unincorporated `operatorDisclosure` (`en`, `ru`, `he`), and default and per-site navigation (`Terms`, `Privacy`, `Oddities`, `404`). Patefona also keeps `About` first.
 - `v1/not-found.json` — localized 404 copy (`en`, `ru`, `he`) and the Sisyphus-in-ouroboros SVG path data (`viewBox="0 0 240 240"`).
 - `v1/legal/<site>/terms.json` & `v1/legal/<site>/privacy.json` — canonical, structured `schemaVersion: 1` legal documents per site, carrying `version`, `effectiveDate`, `updatedAt`, `operator`, `supportedLocales`, and per-locale `sections` (`id`, `heading`, `paragraphs`, optional `bullets`).
 
@@ -36,6 +36,19 @@ https://raw.githubusercontent.com/sipyourdrink-ltd/legal/<ref>/v1/legal/<site>/p
 ```
 
 Each site commits a local hermetic fallback snapshot so offline or isolated Docker builds never fail if GitHub Raw is unreachable, and refreshes it explicitly via `scripts/sync-legal.mjs` (or `tools/sync_legal.py`) when `SYNC_LEGAL=1`.
+
+### Footer navigation
+
+Use `footer.links.bySite[site] ?? footer.links.default` in order. Each item
+has a stable `key`, a display `label` and an `href`. Render
+[Oddities](https://oddities.sipyourdrink.ltd/) as a standard external link
+using its absolute HTTPS URL. Keep local routes and translations for other
+items. Hash routers must preserve the external URL instead of turning the
+`oddities` key into a fragment.
+
+The link is navigation only. Consumers with hardcoded footers need an
+explicit update alongside their snapshot refresh. Verify the rendered link
+before deploying each consumer.
 
 ## Validation
 

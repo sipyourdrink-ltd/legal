@@ -38,8 +38,19 @@ const SITE_MATRIX = {
 
 const EXPECTED_SITES = Object.keys(SITE_MATRIX);
 
+const sharedLinks = [
+  { key: 'terms', label: 'Terms', href: '/terms' },
+  { key: 'privacy', label: 'Privacy', href: '/privacy' },
+  { key: 'oddities', label: 'Oddities', href: 'https://oddities.sipyourdrink.ltd/' },
+  { key: 'notFound', label: '404', href: '/404' },
+];
+assert.deepEqual(footer.links.default, sharedLinks, 'unexpected default footer navigation');
+assert.deepEqual(Object.keys(footer.links.bySite).sort(), [...EXPECTED_SITES].sort(), 'unexpected footer sites');
 for (const site of EXPECTED_SITES) {
-  assert.ok(Array.isArray(footer.links.bySite[site]) && footer.links.bySite[site].length >= 3, `missing links for ${site}`);
+  const expected = site === 'patefona.com'
+    ? [{ key: 'about', label: 'About', href: '/about' }, ...sharedLinks]
+    : sharedLinks;
+  assert.deepEqual(footer.links.bySite[site], expected, `unexpected footer navigation for ${site}`);
 }
 
 for (const key of ['serpent', 'head', 'boulder', 'facets', 'figure']) {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-12",
   "operatorDisclosure": {
     "en": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
     "ru": "Sip Your Drink — незарегистрированное студийное имя частного лица Алекса Черныша (Alex Chernysh, Хайфа, Израиль), а не зарегистрированная компания или юридическое лицо (независимо от домена sipyourdrink.ltd и названия организации sipyourdrink-ltd на GitHub).",
@@ -28,48 +28,57 @@
     "default": [
       { "key": "terms", "label": "Terms", "href": "/terms" },
       { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+      { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
       { "key": "notFound", "label": "404", "href": "/404" }
     ],
     "bySite": {
       "sipyourdrink.ltd": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "bernstein.run": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "patefona.com": [
         { "key": "about", "label": "About", "href": "/about" },
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "regularcv.com": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "hireex.ai": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "getandantino.com": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "glyphshift.app": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ],
       "alexchernysh.com": [
         { "key": "terms", "label": "Terms", "href": "/terms" },
         { "key": "privacy", "label": "Privacy", "href": "/privacy" },
+        { "key": "oddities", "label": "Oddities", "href": "https://oddities.sipyourdrink.ltd/" },
         { "key": "notFound", "label": "404", "href": "/404" }
       ]
     }
