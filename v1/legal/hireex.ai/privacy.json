@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "site": "hireex.ai",
   "docType": "privacy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "effectiveDate": "2026-12-10",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-14",
   "operator": {
     "name": "Alex Chernysh",
     "studioName": "Sip Your Drink",
@@ -26,8 +26,8 @@
       "dir": "ltr",
       "eyebrow": "Privacy · hireex.ai",
       "title": "Privacy — in plain words",
-      "updatedLabel": "Effective date: 2026-12-10 · Last updated: 2026-12-10",
-      "summary": "hireex.ai counts visits without cookies and without storing IP addresses. The Hireex software sends the operator nothing. How to opt out, and your rights.",
+      "updatedLabel": "Effective date: 2026-12-10 · Last updated: 2026-12-14",
+      "summary": "hireex.ai counts visits without cookies and without storing IP addresses. A default Hireex installation sends the operator nothing. How to opt out, and your rights.",
       "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
       "sections": [
         {
@@ -44,8 +44,10 @@
           "id": "website-and-software",
           "heading": "2. The website and the Hireex software are separate",
           "paragraphs": [
-            "This policy covers the hireex.ai website only. The Hireex software is installed and run by you, on your own computer or server. The operator receives nothing from those installations: no telemetry, no analytics, no crash reports, and no update or licence checks.",
-            "Installing does contact GitHub (the installer script) and GitHub Container Registry, ghcr.io (the image), under their own policies. Job sources, AI providers and email are contacted only after you configure them, under those providers' terms.",
+            "This policy covers the hireex.ai website only. The Hireex software is installed and run by you, on your own computer or server. A default installation sends the operator no telemetry, analytics, crash reports, software update checks or licence checks.",
+            "The online image installer uses GitHub for the script and GitHub Container Registry (ghcr.io) for the image, under their own policies. Regular searches use the job sources you turn on. Cloud AI and email delivery require configuration. During setup or when you ask for a model recommendation, Hireex can check a local model server for available models before you choose an AI provider. Each provider's own terms apply.",
+            "In versions that support pack subscriptions, they are off by default. To preview a publisher's key, Hireex downloads the signed index over HTTPS before you confirm an import. When you confirm, Hireex fetches the index again and downloads the matching packs. Each index or pack host can see your Hireex server's outgoing IP address and which files it requests from that host.",
+            "If a pack contains job links, a confirmed import or a later subscription update can fetch postings from their original sources even when those sources are off for regular searches. Scheduled updates require a confirmed first import, a pinned publisher key and an interval you set.",
             "What the software does with data on your machine is described in its own notice: https://github.com/sipyourdrink-ltd/hireex/blob/main/docs/legal/privacy.md."
           ]
         },
