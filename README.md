@@ -3,6 +3,7 @@
 Canonical build-time footer metadata, custom 404 copy/artwork, and `v1` Terms of Use & Privacy Policy documents for websites operated by **Alex Chernysh**:
 
 - `sipyourdrink.ltd` (`en`) — Sip Your Drink studio index
+- `roplu.com` (`en`) — Roplu website, catalog and simulation at `demo.roplu.com`
 - `bernstein.run` (`en`) — Bernstein open-source project & docs site
 - `patefona.com` (`en`, `ru`) — Patefona non-commercial literary radio & 1948 TV station
 - `regularcv.com` (`en`) — regularcv open-source CV layout builder
@@ -43,7 +44,7 @@ Each site commits a local hermetic fallback snapshot so offline or isolated Dock
 npm test
 ```
 
-`test/validate.mjs` enforces schema integrity across `v1/footer.json`, `v1/not-found.json`, and all 16 `v1/legal/<site>/{terms,privacy}.json` documents, checks locale parity and RTL/LTR directionality, verifies unincorporated studio disclosures, and rejects placeholder tokens or restricted professional titles.
+`test/validate.mjs` enforces schema integrity across `v1/footer.json`, `v1/not-found.json`, and all 18 `v1/legal/<site>/{terms,privacy}.json` documents, checks locale parity and RTL/LTR directionality, verifies unincorporated studio disclosures, and rejects placeholder tokens or restricted professional titles.
 
 ## Copyright & Scope Notice
 

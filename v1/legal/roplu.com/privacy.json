@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "site": "roplu.com",
+  "docType": "privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Roplu · Privacy",
+      "title": "Privacy",
+      "updatedLabel": "Effective 2026-12-17 · Updated 2026-12-17",
+      "summary": "Reports and result files stay in this tab. Search runs on the server when you submit a query unless you select device-only search first.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "operator",
+          "heading": "Who handles your information",
+          "paragraphs": [
+            "Alex Chernysh is the controller for personal information processed through roplu.com, www.roplu.com and demo.roplu.com. He operates in Haifa, Israel under the unincorporated studio name Sip Your Drink. It is not a registered company. Contact hey@sipyourdrink.ltd."
+          ]
+        },
+        {
+          "id": "choices",
+          "heading": "Your choices under Section 11",
+          "paragraphs": [
+            "This notice describes the choices covered by Section 11 of Israel’s Privacy Protection Law. There is no legal requirement to supply personal information here. No account is needed. You can decline optional searches and email. You can still browse the library and inspect files locally. Without network requests the server cannot deliver a page. Without contact details the operator may be unable to answer you."
+          ]
+        },
+        {
+          "id": "delivery",
+          "heading": "Opening a page or downloading a file",
+          "paragraphs": [
+            "Cloudflare delivers the website, dashboard and downloads. Requests can include your IP address, requested URL, time, browser information and technical headers. The operator and hosting provider use this information to return the content, keep the service available and diagnose faults. Fonts are served with the site. The site code includes no third-party analytics or tracking cookies.",
+            "Cloudflare may set strictly necessary security cookies to protect the service and distinguish legitimate requests from automated abuse."
+          ]
+        },
+        {
+          "id": "search",
+          "heading": "Choosing where to search",
+          "paragraphs": [
+            "Typing and filters stay in your browser. By default, pressing Search sends nonempty terms to the catalog in a GET request. The terms are part of the request URL. Cloudflare processes that URL to return matching entries. URLs may appear in logs. Use public terms only.",
+            "For a local search, select Search on this device only before submitting. If a request fails, local results cannot recall the query already sent. Clearing results only clears the page."
+          ]
+        },
+        {
+          "id": "clients",
+          "heading": "Connecting a client",
+          "paragraphs": [
+            "Catalog and HTTP MCP requests can include a query, a record ID or client metadata. Cloudflare and the Roplu service process these requests to provide examples and instructions. The service provides no access to a controller. A local stdio client can look up bundled records without a request to this site. A client or model provider may separately process your prompt and tool results under its own policies.",
+            "The Claude Code plugin and Claude Desktop extension include a local copy of the catalog. Downloading either file makes a web request. Looking up an included recipe uses the copy on your machine. If you configure the HTTP catalog separately, the client sends requests to the configured server. Keep reports, account details and private identifiers out of your prompts."
+          ]
+        },
+        {
+          "id": "inspector",
+          "heading": "Opening reports and using the demo",
+          "paragraphs": [
+            "The Inspector reads the JSON record you choose and, optionally, the original result file (artifact) in this tab. It compares file size and SHA-256 locally. The Inspector does not upload or save these files. Clear report removes the displayed values and resets the file controls. Original files, clipboard copies and backups remain on your device.",
+            "The simulations use synthetic records and never contact your controller. The dashboard can remember display preferences in your browser’s local storage until you reset them or clear the site’s data. Downloaded examples stay in your downloads folder until you delete them."
+          ]
+        },
+        {
+          "id": "host",
+          "heading": "Running your own controller",
+          "paragraphs": [
+            "Your local installation keeps job identifiers, events, test results and related evidence on your host. You decide when to remove the history and backups. Uninstalling the application can leave them in place. If you connect a worker, query a provider, pull an image or export metrics, your chosen systems process those requests separately."
+          ]
+        },
+        {
+          "id": "cloud",
+          "heading": "Recovery replay and cloud runs",
+          "paragraphs": [
+            "The dashboard replays a fixed exercise with synthetic records. Playing through a choice does not send your choice to a model or start a cloud job. Fetching the page or the downloadable summary makes an ordinary web request.",
+            "If you run the separate experimental guest profile yourself, your provider receives the mission and program through instance metadata. Console output can include synthetic records and a snapshot. Providers may retain metadata, console history and logs after a VM is removed. Download hosts can receive network and request data during setup. Keep private prompts, customer data, real backups and credentials out of the exercise."
+          ]
+        },
+        {
+          "id": "contact",
+          "heading": "Writing to the studio",
+          "paragraphs": [
+            "Sending email discloses your address, message and any attachments to the mail providers and the operator. Cloudflare Email Routing forwards messages to the studio’s Gmail mailbox, which the operator checks daily. The operator uses them to handle your request and related correspondence. Avoid credentials and personal logs. A page address and a fictional example are usually enough."
+          ]
+        },
+        {
+          "id": "retention",
+          "heading": "Storage and transfers",
+          "paragraphs": [
+            "The catalog application does not maintain a search history or a database of visitors. Cloudflare handles delivery and security for the site and routes studio email. Google hosts the studio mailbox. They may process network data or email outside Israel, including in the United States.",
+            "Their services have separate terms for handling data and different retention periods. You can ask the operator about safeguards for a particular transfer. The operator keeps correspondence as needed to respond, follow up, resolve disputes or comply with legal duties."
+          ]
+        },
+        {
+          "id": "rights",
+          "heading": "Access, correction and complaints",
+          "paragraphs": [
+            "You can ask to inspect and correct personal information under Sections 13 and 14 of Israel’s Privacy Protection Law. Other rights, including deletion, objection, restriction or portability, may apply depending on your location and the processing involved.",
+            "Email hey@sipyourdrink.ltd with the approximate date and context of the request. The operator may need to verify your identity. Expect a response within 30 days or sooner where applicable law requires it.",
+            "You can raise concerns with the Israeli Privacy Protection Authority (הרשות להגנת הפרטיות) or the competent authority where you live. This page identifies its effective date and will describe material changes."
+          ]
+        }
+      ]
+    }
+  }
+}

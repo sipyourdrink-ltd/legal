@@ -26,6 +26,7 @@ for (const locale of ['en', 'ru', 'he']) {
 }
 
 const SITE_MATRIX = {
+  'roplu.com': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
   'sipyourdrink.ltd': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
   'bernstein.run': { locales: ['en'], email: 'forte@bernstein.run' },
   'patefona.com': { locales: ['en', 'ru'], email: 'concerns@patefona.com' },

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "site": "roplu.com",
+  "docType": "terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "operator": {
+    "name": "Alex Chernysh",
+    "studioName": "Sip Your Drink",
+    "legalStatus": "individual",
+    "registeredCompany": false,
+    "city": "Haifa",
+    "country": "Israel",
+    "contactEmail": "hey@sipyourdrink.ltd",
+    "governingLaw": "State of Israel",
+    "venue": "Competent courts of Haifa, Israel (subject to mandatory consumer-law carve-out)"
+  },
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en"
+  ],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": "ltr",
+      "eyebrow": "Roplu · Terms of Use",
+      "title": "Terms of Use",
+      "updatedLabel": "Effective 2026-12-17 · Updated 2026-12-17",
+      "summary": "Use the guides to run a test on a host you control. Review every command and check the original attempt before retrying.",
+      "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
+      "sections": [
+        {
+          "id": "operator",
+          "heading": "Who runs Roplu",
+          "paragraphs": [
+            "Alex Chernysh operates roplu.com, www.roplu.com and demo.roplu.com as an individual in Haifa, Israel under the unincorporated studio name Sip Your Drink. It is not a registered company. Contact hey@sipyourdrink.ltd for questions about the site, accessibility or permissions."
+          ]
+        },
+        {
+          "id": "scope",
+          "heading": "What you can do here",
+          "paragraphs": [
+            "Read the documentation, search the catalog and try a simulated dashboard with fictional jobs and a replay of a recorded synthetic exercise. The dashboard runs in your browser. The website does not host your tests, allocate machines or control your installation.",
+            "The catalog API and Model Context Protocol (MCP) tools return instructions and examples. A connected assistant may have other tools of its own. Check its permissions before you ask it to run anything."
+          ]
+        },
+        {
+          "id": "software",
+          "heading": "Software, examples and illustrations",
+          "paragraphs": [
+            "Roplu 0.2.0 includes software distributed under the Apache License 2.0 and components with their own licenses. See LICENSE, NOTICE, ATTRIBUTION.md and the component notices supplied with your copy. Those licenses govern the software and take precedence over these website terms for that software.",
+            "You may reproduce the supplied Roplu logos, wordmarks, banners, illustrations and screenshots unchanged in coverage of Roplu. Credit Roplu / Sip Your Drink and cite www.roplu.com as the source. Do not imply endorsement or a partnership.",
+            "This permission grants no general trademark license. Existing licenses, statutory rights and the public domain status of the original Tenniel drawings are unaffected. For other uses that need permission, ask the studio first. References to third-party products do not imply endorsement."
+          ]
+        },
+        {
+          "id": "assistant",
+          "heading": "Connecting an assistant",
+          "paragraphs": [
+            "The optional Claude Code plugin and Claude Desktop extension are independent Roplu downloads. The LICENSE.md file in each download covers its software, catalog and guides under Apache License 2.0. The grant excludes the Roplu name, logos, icons and artwork. Review the files, permissions and notices before use. Anthropic does not operate this service. Your client account, usage limits and fees are separate."
+          ]
+        },
+        {
+          "id": "install",
+          "heading": "Installing a controller",
+          "paragraphs": [
+            "Compare the ZIP’s SHA-256 digest with a trusted release record and check the extracted kit before installing it. Docker and worker images are obtained separately. Registry downloads, cloud services and coding clients have their own terms and may charge you.",
+            "Use a trusted, single-operator host. The local dashboard can expose saved evidence to processes that can reach it. Back up your state before removing the installation. The software runs reviewed Node.js tests in Docker. A platform listed for inventory does not imply automatic provisioning or execution."
+          ]
+        },
+        {
+          "id": "recovery",
+          "heading": "If a connection drops",
+          "paragraphs": [
+            "Find the original attempt and check its result and cleanup evidence separately. A passing result can still occupy a slot. A matching checksum cannot establish authorship or free a slot. Check the original controller before retrying or reusing capacity."
+          ]
+        },
+        {
+          "id": "cloud",
+          "heading": "Running the optional cloud drill",
+          "paragraphs": [
+            "The replay is free to explore in your browser. Reproducing a run in your own accounts can incur compute, storage, address, networking and transfer charges. Confirm permissions, prices, limits and deletion rights before launching. Confirm removal with each provider even after an error.",
+            "The source-based experiment uses separate provider images, model weights and runtime downloads. Review their terms and licenses before use. A completed synthetic drill gives no assurance about your backups, availability or production readiness."
+          ]
+        },
+        {
+          "id": "acceptable",
+          "heading": "Responsible use",
+          "paragraphs": [
+            "Use hosts and files you have permission to manage. Keep confidential material out of searches, examples and support messages. Do not disrupt the service or use it to interfere with another person’s systems."
+          ]
+        },
+        {
+          "id": "limitations",
+          "heading": "Availability and responsibility",
+          "paragraphs": [
+            "The site, guides, catalog, examples and responses from the API and MCP tools are free and provided as they are. Their accuracy and suitability depend on your setup. Check the commands and try them with disposable data first. The operator does not promise uninterrupted availability or individual support.",
+            "To the extent permitted by law, the operator is not liable for loss arising from following a guide, running an example or acting on a catalog, API or MCP response. This limit does not apply to personal injury, intentional misconduct or any liability that the law does not allow us to limit. These terms preserve rights and remedies that cannot legally be excluded.",
+            "The applicable software licenses set out their own warranty and liability provisions."
+          ]
+        },
+        {
+          "id": "law",
+          "heading": "Applicable law and courts",
+          "paragraphs": [
+            "These terms are governed by the laws of the State of Israel. Disputes may be brought before the competent courts of Haifa, Israel. Any mandatory consumer-protection and data-protection rights, including applicable rights to bring proceedings locally, are preserved."
+          ]
+        },
+        {
+          "id": "updates",
+          "heading": "Changes and contact",
+          "paragraphs": [
+            "The effective date above identifies the current version. Material changes will be described here. To report a problem, email hey@sipyourdrink.ltd with the page address and a fictional example that reproduces the issue. Do not send private logs."
+          ]
+        }
+      ]
+    }
+  }
+}
