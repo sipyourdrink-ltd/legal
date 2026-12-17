@@ -73,7 +73,7 @@
           "heading": "Opening reports and using the demo",
           "paragraphs": [
             "The Inspector reads the JSON record you choose and, optionally, the original result file (artifact) in this tab. It compares file size and SHA-256 locally. The Inspector does not upload or save these files. Clear report removes the displayed values and resets the file controls. Original files, clipboard copies and backups remain on your device.",
-            "The simulations use synthetic records and never contact your controller. The dashboard can remember display preferences in your browser’s local storage until you reset them or clear the site’s data. Downloaded examples stay in your downloads folder until you delete them."
+            "The simulations use synthetic records and never contact your controller. The website saves a Light or Dark theme choice in this browser’s local storage. Choose System or clear the site’s data to remove that choice. The dashboard can remember display preferences in your browser’s local storage until you reset them or clear the site’s data. Downloaded examples stay in your downloads folder until you delete them."
           ]
         },
         {
