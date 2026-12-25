@@ -158,7 +158,8 @@
           ],
           "id": "changes"
         }
-      ]
+      ],
+      "sourceHash": "26aaa263f11f18e5b7fecf416eadd8571d0ce0dbfb1d14f3bc50b6a1eb483efe"
     },
     "hi": {
       "lang": "hi",
@@ -226,7 +227,8 @@
           ],
           "id": "changes"
         }
-      ]
+      ],
+      "sourceHash": "26aaa263f11f18e5b7fecf416eadd8571d0ce0dbfb1d14f3bc50b6a1eb483efe"
     },
     "zh-Hans": {
       "lang": "zh-Hans",
@@ -294,7 +296,8 @@
           ],
           "id": "changes"
         }
-      ]
+      ],
+      "sourceHash": "26aaa263f11f18e5b7fecf416eadd8571d0ce0dbfb1d14f3bc50b6a1eb483efe"
     }
   }
 }
