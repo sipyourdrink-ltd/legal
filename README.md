@@ -2,9 +2,9 @@
 
 Canonical build-time footer metadata, custom 404 copy/artwork, and `v1` Terms of Use & Privacy Policy documents for websites operated by **Alex Chernysh**:
 
-- `sipyourdrink.ltd` (`en`) — Sip Your Drink studio index
+- `sipyourdrink.ltd` (terms: `en`; privacy: `en`, `ru`, `hi`, `zh-Hans`) — Sip Your Drink studio index
 - `roplu.com` (`en`) — Roplu website, catalog and simulation at `demo.roplu.com`
-- `bernstein.run` (`en`) — Bernstein open-source project & docs site
+- `bernstein.run` (terms: `en`; privacy: `en`, `ru`, `hi`, `zh-Hans`) — Bernstein open-source project & docs site
 - `patefona.com` (`en`, `ru`) — Patefona non-commercial literary radio & 1948 TV station
 - `regularcv.com` (`en`) — regularcv open-source CV layout builder
 - `hireex.ai` (`en`) — Hireex job-seeker software information site
