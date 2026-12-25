@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -27,8 +28,8 @@ for (const locale of ['en', 'ru', 'he']) {
 
 const SITE_MATRIX = {
   'roplu.com': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
-  'sipyourdrink.ltd': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
-  'bernstein.run': { locales: ['en'], email: 'forte@bernstein.run' },
+  'sipyourdrink.ltd': { locales: ['en'], privacyLocales: ['en', 'ru', 'hi', 'zh-Hans'], email: 'hey@sipyourdrink.ltd' },
+  'bernstein.run': { locales: ['en'], privacyLocales: ['en', 'ru', 'hi', 'zh-Hans'], email: 'forte@bernstein.run' },
   'patefona.com': { locales: ['en', 'ru'], email: 'concerns@patefona.com' },
   'regularcv.com': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
   'hireex.ai': { locales: ['en'], email: 'hey@sipyourdrink.ltd' },
@@ -101,21 +102,41 @@ for (const [site, spec] of Object.entries(SITE_MATRIX)) {
     assert.equal(doc.operator?.contactEmail, spec.email, `${rel}: contactEmail mismatch`);
 
     assert.equal(doc.defaultLocale, 'en', `${rel}: defaultLocale must be en`);
-    assert.deepEqual(doc.supportedLocales, spec.locales, `${rel}: supportedLocales mismatch`);
-    assert.deepEqual(Object.keys(doc.locales), spec.locales, `${rel}: locales keys mismatch`);
+    const expectedLocales = docType === 'privacy' ? (spec.privacyLocales || spec.locales) : spec.locales;
+    assert.deepEqual(doc.supportedLocales, expectedLocales, `${rel}: supportedLocales mismatch`);
+    assert.deepEqual(Object.keys(doc.locales), expectedLocales, `${rel}: locales keys mismatch`);
 
     let baselineSectionIds = null;
 
-    for (const locale of spec.locales) {
+    for (const locale of expectedLocales) {
       const loc = doc.locales[locale];
       assert.equal(loc.lang, locale, `${rel} [${locale}]: lang mismatch`);
       assert.equal(loc.dir, locale === 'he' ? 'rtl' : 'ltr', `${rel} [${locale}]: dir mismatch`);
       assert.ok(loc.eyebrow?.length > 3, `${rel} [${locale}]: missing eyebrow`);
-      assert.ok(loc.title?.length > 2, `${rel} [${locale}]: missing title`);
+      assert.ok(loc.title?.length >= (locale === 'zh-Hans' ? 2 : 3), `${rel} [${locale}]: missing title`);
       assert.ok(loc.updatedLabel?.length > 10, `${rel} [${locale}]: missing updatedLabel`);
       assert.ok(loc.summary?.length > 20, `${rel} [${locale}]: missing summary`);
-      assert.equal(loc.operatorDisclosure, footer.operatorDisclosure[locale], `${rel} [${locale}]: operatorDisclosure mismatch`);
+      const disclosure = docType === 'privacy' && spec.privacyLocales && locale !== 'en'
+        ? JSON.parse(fs.readFileSync(path.join(root, 'v1/legal/sipyourdrink.ltd/privacy.json'), 'utf8')).locales[locale].operatorDisclosure
+        : footer.operatorDisclosure[locale];
+      assert.equal(loc.operatorDisclosure, disclosure, `${rel} [${locale}]: operatorDisclosure mismatch`);
       assert.ok(Array.isArray(loc.sections) && loc.sections.length >= 5, `${rel} [${locale}]: insufficient sections`);
+
+      if (docType === 'privacy' && spec.privacyLocales && locale !== 'en') {
+        assert.equal(loc.operatorDisclosure, loc.sections[0].paragraphs[1], `${rel} [${locale}]: disclosure not rendered`);
+        assert.notEqual(loc.summary, doc.locales.en.summary, `${rel} [${locale}]: summary untranslated`);
+        const sourceHash = createHash('sha256').update(JSON.stringify(doc.locales.en)).digest('hex');
+        assert.equal(loc.sourceHash, sourceHash, `${rel} [${locale}]: English source changed; review translation`);
+        for (const [index, section] of loc.sections.entries()) {
+          const source = doc.locales.en.sections[index];
+          assert.equal(section.paragraphs.length, source.paragraphs.length, `${rel} [${locale}]#${source.id}: paragraph count drift`);
+          assert.equal((section.bullets || []).length, (source.bullets || []).length, `${rel} [${locale}]#${source.id}: bullet count drift`);
+          assert.notEqual(section.heading, source.heading, `${rel} [${locale}]#${source.id}: heading untranslated`);
+          section.paragraphs.forEach((text, i) => assert.notEqual(text, source.paragraphs[i], `${rel} [${locale}]#${source.id}: paragraph untranslated`));
+          (section.bullets || []).forEach((text, i) => assert.notEqual(text, source.bullets[i], `${rel} [${locale}]#${source.id}: bullet untranslated`));
+        }
+        assert.ok(loc.updatedLabel.includes(doc.updatedAt) && loc.updatedLabel.includes(doc.effectiveDate), `${rel} [${locale}]: date mismatch`);
+      }
 
       const sectionIds = loc.sections.map((s) => s.id);
       if (!baselineSectionIds) {
