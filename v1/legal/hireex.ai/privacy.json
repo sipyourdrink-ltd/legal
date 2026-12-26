@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "site": "hireex.ai",
   "docType": "privacy",
-  "version": "1.0.1",
-  "effectiveDate": "2026-12-10",
-  "updatedAt": "2026-12-14",
+  "version": "1.1.0",
+  "effectiveDate": "2026-12-27",
+  "updatedAt": "2026-12-27",
   "operator": {
     "name": "Alex Chernysh",
     "studioName": "Sip Your Drink",
@@ -26,18 +26,18 @@
       "dir": "ltr",
       "eyebrow": "Privacy · hireex.ai",
       "title": "Privacy — in plain words",
-      "updatedLabel": "Effective date: 2026-12-10 · Last updated: 2026-12-14",
-      "summary": "hireex.ai counts visits without cookies and without storing IP addresses. A default Hireex installation sends the operator nothing. How to opt out, and your rights.",
+      "updatedLabel": "Effective date: 2026-12-27 · Last updated: 2026-12-27",
+      "summary": "Your CV stays in your browser during a job search. Greenhouse sees your IP address and the job lists your browser requests. Visits are counted only on the Privacy and Terms pages, without cookies. A default Hireex installation sends the operator nothing.",
       "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
       "sections": [
         {
           "id": "controller",
           "heading": "1. Who operates hireex.ai and voluntary provision",
           "paragraphs": [
-            "hireex.ai is a static informational website operated by Alex Chernysh, an individual in Haifa, Israel (data controller). Privacy and data-rights contact: hey@sipyourdrink.ltd.",
+            "hireex.ai is operated by Alex Chernysh, an individual in Haifa, Israel (data controller). The site describes the Hireex software and has a job search that runs in your browser. Privacy and data-rights contact: hey@sipyourdrink.ltd.",
             "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
-            "hireex.ai has no accounts, no forms, no cookies and no email collection. Fonts are served from the site itself. We do count visits: section 3 says exactly what is recorded.",
-            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): you have no statutory obligation to provide any personal data. Visiting the site needs none from you."
+            "hireex.ai has no accounts, no cookies and no email collection. The job search has text fields and a file picker. What you enter there stays in your browser, as sections 3 and 4 explain. The job check at hireex.ai/check/ also reads a file you choose in your browser and forgets it when you reload the page. Fonts are served from the site itself. Visits are counted only on the Privacy and Terms pages: section 5 says exactly what is recorded.",
+            "Notice under Section 11 of the Israeli Privacy Protection Law, 5741-1981 (Amendment 13): you have no statutory obligation to provide any personal data. You can visit the site without entering any."
           ]
         },
         {
@@ -48,14 +48,38 @@
             "The online image installer uses GitHub for the script and GitHub Container Registry (ghcr.io) for the image, under their own policies. Regular searches use the job sources you turn on. Cloud AI and email delivery require configuration. During setup or when you ask for a model recommendation, Hireex can check a local model server for available models before you choose an AI provider. Each provider's own terms apply.",
             "In versions that support pack subscriptions, they are off by default. To preview a publisher's key, Hireex downloads the signed index over HTTPS before you confirm an import. When you confirm, Hireex fetches the index again and downloads the matching packs. Each index or pack host can see your Hireex server's outgoing IP address and which files it requests from that host.",
             "If a pack contains job links, a confirmed import or a later subscription update can fetch postings from their original sources even when those sources are off for regular searches. Scheduled updates require a confirmed first import, a pinned publisher key and an interval you set.",
-            "What the software does with data on your machine is described in its own notice: https://github.com/sipyourdrink-ltd/hireex/blob/main/docs/legal/privacy.md."
+            "What the software does with data on your machine is described in its own notice: https://github.com/sipyourdrink-ltd/hireex/blob/main/docs/legal/privacy.md.",
+            "The live demo at demo.hireex.ai is a separate service with fictional jobs. This policy does not cover it; its own notice is at https://demo.hireex.ai/legal/demo. It runs on a server, not in your browser. Starting it creates a temporary anonymous account and sets a session cookie and a security cookie. Do not type personal information into the demo."
+          ]
+        },
+        {
+          "id": "find",
+          "heading": "3. Job search: what leaves your browser",
+          "paragraphs": [
+            "This section covers the search box on the home page and the search page at hireex.ai/find/. Both read your job title, place, skills or CV in your browser. That text is not sent to the operator, to Greenhouse or to an employer.",
+            "Nothing is requested from a job board until you start a search. Your browser then contacts Greenhouse (boards-api.greenhouse.io) directly. It reads the public job lists of Monzo, Figma, Stripe, Grafana Labs and Canonical, then up to six postings that match. One search makes at most eleven requests. When you ask whether your saved jobs are still listed, your browser makes up to ten more each time.",
+            "Greenhouse can see your IP address, your browser's usual request headers, that the request came from hireex.ai, and which lists and postings were requested. The postings can hint at the work you are looking for. The requests carry no CV text, search criteria or cookies. Greenhouse handles them under its own privacy policy. The operator does not receive them.",
+            "\"Review in my chat\" prepares a text in your browser. It goes to your clipboard only when you choose to copy it. It contains your search criteria and the listings shown. Your CV text is added only if you tick that option, and only for that one copy. Some devices sync the clipboard. The chat service you paste into receives the text under its own policy. The link that opens Claude carries none of it."
+          ]
+        },
+        {
+          "id": "find-storage",
+          "heading": "4. Job search: what your browser keeps",
+          "paragraphs": [
+            "The search uses the storage of your own browser. These entries stay on your device and are not sent to the operator. Clearing the site data for hireex.ai in your browser settings deletes all of them. On a shared device, do that before you leave."
+          ],
+          "bullets": [
+            "hireex.find.start.v1 (session storage): written when you start a search from the home page. It holds the recognized job titles, places, skills, remote choice and years of experience, and the time. The search page deletes it as it opens and ignores it after 30 seconds.",
+            "hireex.find.search.v1 (local storage): written only if you tick \"Remember this search in this browser\". It holds your search criteria, the IDs of the jobs shown and the time of the search. \"Forget search\" or unticking the box deletes it.",
+            "hireex.find.saved.v1 (local storage): written only if you save a job. It holds a copy of each saved job's title, employer, location, link and ID, and the time you saved it. Removing a job from Saved deletes its copy.",
+            "syd-theme (local storage): written only if you choose the light or dark theme on the home page."
           ]
         },
         {
           "id": "visit-statistics",
-          "heading": "3. Visit statistics",
+          "heading": "5. Visit statistics on two pages",
           "paragraphs": [
-            "Yes, we count visits. The tool is Umami 3.1.0, a self-hosted instance at analytics.alexchernysh.com, run by Alex Chernysh on a server from Netcup GmbH in the EU. For each page view it records:"
+            "Only the Privacy and Terms pages load a visit counter. The home page, the search page, the guides, the job check, the licence page and the page for employers do not. The tool is Umami 3.1.0, a self-hosted instance at analytics.alexchernysh.com, run by Alex Chernysh on a server from Netcup GmbH in the EU. For each view of those two pages it records:"
           ],
           "bullets": [
             "the page path (query strings and #fragments are not recorded);",
@@ -67,41 +91,42 @@
         },
         {
           "id": "what-is-not-stored",
-          "heading": "4. Cookies, IP address, retention and access",
+          "heading": "6. Cookies, IP address, retention and access",
           "paragraphs": [
-            "No cookies are used, and the statistics script stores nothing in your browser. It also counts clicks on links that lead to other websites, and records the destination address.",
-            "Your IP address is not stored. It is used in memory to derive the location and a session identifier. That identifier is a hash of the website ID, your IP address, your user agent and a secret salt that changes every month. Visits within one month can be grouped, but not tied to a person or followed across months or sites.",
+            "No cookies are used, and the statistics script stores nothing in your browser. On those two pages it also counts clicks on links that lead to other websites, and records the destination address.",
+            "The statistics do not store your IP address. It is used in memory to derive the location and a session identifier. That identifier is a hash of the website ID, your IP address, your user agent and a secret salt that changes every month. Visits within one month can be grouped, but not tied to a person or followed across months or sites.",
             "Statistics are kept for 24 months and then deleted automatically. Only Alex Chernysh has access. Database backups are kept with Cloudflare R2."
           ]
         },
         {
           "id": "purpose-and-opt-out",
-          "heading": "5. Why we count, and how to stop it",
+          "heading": "7. Why we count, and how to stop it",
           "paragraphs": [
-            "Purpose and legal basis: to understand which pages and instructions are used and to keep the site working (GDPR Art. 6(1)(f), legitimate interest). The statistics are not used for advertising or profiling, are not sold and are not shared.",
+            "Purpose and legal basis: to see whether these pages are read and working (GDPR Art. 6(1)(f), legitimate interest). The statistics are not used for advertising or profiling, are not sold and are not shared.",
             "The script is not loaded at all when your browser sends Do Not Track or Global Privacy Control. The Privacy page of the site also has a button that stops counting in that browser. It saves a single flag, umami.disabled, in the browser's local storage, and the same button can undo it. Content blockers work too. The site works the same without the script."
           ]
         },
         {
           "id": "hosting-and-links",
-          "heading": "6. Cloudflare hosting and links to other sites",
+          "heading": "8. Cloudflare hosting and links to other sites",
           "paragraphs": [
-            "Cloudflare, Inc. hosts the site. It processes your IP address and HTTP request headers to deliver the site and fend off attacks, and keeps aggregate traffic metrics under its own policy. The site's Content-Security-Policy allows scripts only from hireex.ai and analytics.alexchernysh.com.",
-            "The site links to GitHub, regularcv.com, getandantino.com and patefona.com. Those services have their own policies. Nothing is sent to them unless you click a link."
+            "Cloudflare, Inc. hosts the site. It processes your IP address and HTTP request headers to deliver the site and fend off attacks, and keeps aggregate traffic metrics under its own policy. The site's Content-Security-Policy allows scripts only from hireex.ai and, outside the home and search pages, analytics.alexchernysh.com. Only the search page may contact Greenhouse.",
+            "The site links to other services, including GitHub, Claude, employers' job postings, official job services, regularcv.com, getandantino.com and patefona.com. They have their own policies. Following a link opens that service, which then sees your visit. Apart from Cloudflare, the job search in section 3 and the visit counter in section 5, the pages of hireex.ai contact no other service on their own."
           ]
         },
         {
           "id": "transfers",
-          "heading": "7. International transfers",
+          "heading": "9. International transfers",
           "paragraphs": [
-            "Visit statistics are processed on a Netcup server in the EU. Transfers to Cloudflare, Inc. (EU/US) are safeguarded under the EU-US Data Privacy Framework and European Commission Standard Contractual Clauses (SCCs)."
+            "Visit statistics are processed on a Netcup server in the EU. Transfers to Cloudflare, Inc. (EU/US) are safeguarded under the EU-US Data Privacy Framework and European Commission Standard Contractual Clauses (SCCs).",
+            "During a job search your browser contacts Greenhouse directly. Its own privacy policy says where it processes data."
           ]
         },
         {
           "id": "your-rights",
-          "heading": "8. Your privacy rights and policy updates",
+          "heading": "10. Your privacy rights and policy updates",
           "paragraphs": [
-            "Under the GDPR (Articles 15–22) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you may request access to, correction of, deletion of, restriction of, or a copy of personal data held about you by emailing hey@sipyourdrink.ltd. We respond within 30 days. Because the statistics do not store IP addresses and the session identifier cannot be linked back to you, we may be unable to find data about one visit.",
+            "Under the GDPR (Articles 15–22) and the Israeli Privacy Protection Law, 5741-1981 (Sections 13–14 — זכות עיון, תיקון ומחיקה), you may request access to, correction of, deletion of, restriction of, or a copy of personal data held about you by emailing hey@sipyourdrink.ltd. We respond within 30 days. Search criteria and saved jobs are only in your browser, so you delete them there. Because the statistics do not store IP addresses and the session identifier cannot be linked back to you, we may be unable to find data about one visit.",
             "You also have the right to lodge a complaint with your local EU/EEA or UK data-protection supervisory authority, or in Israel with the Privacy Protection Authority (הרשות להגנת הפרטיות, gov.il). Changes to this policy update the dates at the top of this page."
           ]
         }
