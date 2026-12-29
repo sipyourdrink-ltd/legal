@@ -30,7 +30,7 @@
       "eyebrow": "Privacy · bernstein.run",
       "title": "Privacy",
       "updatedLabel": "Effective date: 2026-12-29 · Last updated: 2026-12-29",
-      "summary": "Learn what bernstein.run records, what stays in your browser, how to allow or stop optional browser statistics, and what rights you have under the GDPR and the Israeli Privacy Protection Law.",
+      "summary": "What bernstein.run records, what it keeps in your browser, how to turn browser analytics off, and your GDPR and Israeli Privacy Protection Law rights.",
       "operatorDisclosure": "Sip Your Drink is an unincorporated studio name of Alex Chernysh, an individual operating in Haifa, Israel, and is not a registered company or limited-liability entity (notwithstanding the sipyourdrink.ltd domain and sipyourdrink-ltd GitHub organization handle).",
       "sections": [
         {
@@ -131,7 +131,7 @@
       "eyebrow": "Конфиденциальность · bernstein.run",
       "title": "Конфиденциальность",
       "updatedLabel": "Дата вступления в силу: 2026-12-29 · Последнее обновление: 2026-12-29",
-      "summary": "Узнайте, какие данные записывает bernstein.run, что остаётся в вашем браузере, как разрешить или остановить необязательную статистику и какие права вам дают GDPR и Закон Израиля о защите частной жизни.",
+      "summary": "Какие данные записывает bernstein.run, что сайт хранит в вашем браузере, как отключить браузерную аналитику и какие права у вас есть по GDPR и Закону Израиля о защите частной жизни.",
       "operatorDisclosure": "Sip Your Drink — название студии, под которым работает Алекс Черныш (Alex Chernysh), физическое лицо из Хайфы, Израиль. Студия действует без образования юридического лица и не является зарегистрированной компанией или организацией с ограниченной ответственностью, несмотря на домен sipyourdrink.ltd и имя организации sipyourdrink-ltd в GitHub.",
       "sections": [
         {
@@ -225,7 +225,7 @@
           ]
         }
       ],
-      "sourceHash": "4b95250be73f4bffcef8af19674359069e0593d1e8ecf4789b17bc8992f8d912"
+      "sourceHash": "6302d3d8ba258981a945916de9c2beeb6bcdecf22e363d4c1a6adc096daf7ee7"
     },
     "hi": {
       "lang": "hi",
@@ -233,7 +233,7 @@
       "eyebrow": "गोपनीयता · bernstein.run",
       "title": "गोपनीयता",
       "updatedLabel": "प्रभावी तिथि: 2026-12-29 · अंतिम अपडेट: 2026-12-29",
-      "summary": "जानें कि bernstein.run कौन-सा डेटा दर्ज करता है, आपके ब्राउज़र में क्या रहता है, वैकल्पिक ब्राउज़र आँकड़ों की अनुमति कैसे दें या उन्हें कैसे रोकें, और GDPR व इज़राइली गोपनीयता संरक्षण कानून के तहत आपके क्या अधिकार हैं।",
+      "summary": "bernstein.run क्या रिकॉर्ड करता है, आपके ब्राउज़र में क्या रखता है, ब्राउज़र एनालिटिक्स कैसे बंद करें और GDPR तथा इज़राइल के गोपनीयता संरक्षण कानून के तहत आपके क्या अधिकार हैं।",
       "operatorDisclosure": "Sip Your Drink, इसराइल के हाइफ़ा में कार्यरत व्यक्ति Alex Chernysh का एक अनिगमित स्टूडियो नाम है; यह पंजीकृत कंपनी या सीमित देयता वाली इकाई नहीं है (sipyourdrink.ltd डोमेन और sipyourdrink-ltd GitHub संगठन नाम के बावजूद)।",
       "sections": [
         {
@@ -327,7 +327,7 @@
           ]
         }
       ],
-      "sourceHash": "4b95250be73f4bffcef8af19674359069e0593d1e8ecf4789b17bc8992f8d912"
+      "sourceHash": "6302d3d8ba258981a945916de9c2beeb6bcdecf22e363d4c1a6adc096daf7ee7"
     },
     "zh-Hans": {
       "lang": "zh-Hans",
@@ -335,7 +335,7 @@
       "eyebrow": "隐私 · bernstein.run",
       "title": "隐私",
       "updatedLabel": "生效日期：2026-12-29 · 最后更新：2026-12-29",
-      "summary": "了解 bernstein.run 记录哪些数据、哪些数据留在您的浏览器中、如何允许或停止可选的浏览器统计，以及您根据 GDPR 和《以色列隐私保护法》享有的权利。",
+      "summary": "了解 bernstein.run 记录哪些数据、在您的浏览器中保留哪些数据、如何关闭浏览器分析，以及您根据 GDPR 和《以色列隐私保护法》享有的权利。",
       "operatorDisclosure": "Sip Your Drink 是在以色列海法开展活动的个人 Alex Chernysh 使用的非公司化工作室名称，并非注册公司或有限责任实体（尽管使用 sipyourdrink.ltd 域名和 sipyourdrink-ltd GitHub 组织名称）。",
       "sections": [
         {
@@ -429,7 +429,7 @@
           ]
         }
       ],
-      "sourceHash": "4b95250be73f4bffcef8af19674359069e0593d1e8ecf4789b17bc8992f8d912"
+      "sourceHash": "6302d3d8ba258981a945916de9c2beeb6bcdecf22e363d4c1a6adc096daf7ee7"
     }
   }
 }
